@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:08:42.364Z",
+  "generatedAt": "2026-11-29T04:43:46.292Z",
   "status": "ok",
   "feedFailures": [],
   "coveredScenarioTags": [
@@ -11,12 +11,12 @@
   ],
   "articles": [
     {
-      "id": "n37",
-      "headline": "Solo 20 altcoins resistieron la caída del mercado: una subió 538%",
-      "summary": "Solo 20 altcoins resistieron la caída del mercado: una subió 538%",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWFLY3lpMi1JdEFFZEJQX3ZzMmprNU44OV9kcUZ1dmFsdVJEbVR5cUplR0xkeGxRLVBLaHZ4Q3BHclNuZTIwcDBnTVFQRDM2Z0RCSjlGejJWUU1TRDJQZ0I2N0lza2tSTXdtS1czc0Fvc2pWQTlQSm0xOUxGeEVoR3hIMA?oc=5",
-      "datetime": "2026-11-28T22:20:00.000Z",
+      "id": "n78",
+      "headline": "Criptomonedas hoy: cotización de las principales divisas digitales al 29 de noviembre",
+      "summary": "Criptomonedas hoy: cotización de las principales divisas digitales al 29 de noviembre",
+      "source": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYU5CVE5KZ3VsVVcwZEhBaVE4RDYxaVBnZEsyWWJZMThfVTJwTUh3ajN2XzM4bTg4Q01ERUJodkVzQk1QeFRzMkdqOURJWUVGcXktd2VKSWJyMm93azY4cGluUTZtdl9RZzY1RmRXV0RNRTlhRE1xMTA3Z2cxMUcxdDd6ZVZwb0MxVkpOX1lxMGYxUVNaOERubkVmNHNSVXZxREhxTXhjWnlwbS1wSlpiWDEya0doalcxMkJ0OXRmV0thMkljNmVDOVJtQ2IwN0dBZzNj?oc=5",
+      "datetime": "2026-11-29T04:00:00.000Z",
       "topics": [
         {
           "id": "criptomonedas",
@@ -29,12 +29,48 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n90",
+      "id": "n32",
+      "headline": "El BoJ traza vínculos entre stablecoins y dinero central",
+      "summary": "El BoJ traza vínculos entre stablecoins y dinero central",
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkVVVDRFTGt1Vi15V0EzWVJGS3BsYVoxbmYwY2JjZkl1Tkc0VmlwMDVNcWRwQXFmMUVXTjdKeHhnMWpxWXExMHo5YnpadS1LcVRfa2ZLWEFvU29uT0YzdkhMQVMwSWVlY1BTTkhaUXpvZUczZ1N6eWJLX3N1UllqYmNUMUtNTWZiRnU3Y0lEVzBJdTltMDJGV1c0c0g2d3hBTzZRdkJUVGlJZw?oc=5",
+      "datetime": "2026-11-29T02:45:00.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n61",
+      "headline": "Midnight (NIGHT) sube un 4,7 % tras un memorando de entendimiento sobre pagos en Japón",
+      "summary": "Midnight (NIGHT) sube un 4,7 % tras un memorando de entendimiento sobre pagos en Japón",
+      "source": "CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GQ3F0NUI2NGxNbjFMVjljSF9VU05CbXA2ZnRsaXhrWVJRVVhhNERaeDVacWREb1hwd3hheExEMjlfYlpNUHpCU0tfU1pMU2hwNVNUSTRUR2htd2VvYkd4MmFGRFlvRFdEVjk4R0luVG8xSG5q?oc=5",
+      "datetime": "2026-11-29T02:04:00.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n88",
       "headline": "Criptomonedas hoy: cotización de las principales divisas digitales al 28 de noviembre",
       "summary": "Criptomonedas hoy: cotización de las principales divisas digitales al 28 de noviembre",
       "source": "La Nación",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjJNVHdWUWNxbGhicUo2bWdIcThCVkhSUm84YTd6SVd5eEVTYURoTzFjVkE1NmFhUXdNSElyMEgwbEdjMEc3Zl9sNlNTLVpOTnBqaVR3MEtscnQtWHJsanpBNWZVWG1lWXJQcjlZZjRTZW1lb19CUERoZWphWDdYblBUSFJjMjZfVnlmZEFOWmNrR25FVVR1eXdOLThTcnhiaERfUk1CSXRDal9sa0NTbWpVVzZKNXNYTnpBanNOeks2U1FJbFNZRkgtak82VjllaDBR?oc=5",
-      "datetime": "2026-11-28T22:00:00.000Z",
+      "datetime": "2026-11-29T02:00:00.000Z",
       "topics": [
         {
           "id": "criptomonedas",
@@ -47,7 +83,25 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n109",
+      "id": "n38",
+      "headline": "El co-CEO de Binance vincula el hackeo de 6.3B $ a…",
+      "summary": "El co-CEO de Binance vincula el hackeo de 6.3B $ a…",
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2lOYUZnUUg2T3JOSXF5dERYM2FQc3pJME1Ca241SWd2YkhGLVREazh5djQwTEVjQ1lmRV9aWk9EdEtLcE9kUllCT1NSTTJJTjkxaF94Z2JEMzZYWFZjZERLT3FBWllpRzNSVWQwRUxDQXhEQzNrSGdJd2RqRXNlVWt6OW5zeW0zbUpkZ2ZqS3ZvYXlPZTBPVlNjWklmcDZLN3VoMm5xT2dQbl9qeXc?oc=5",
+      "datetime": "2026-11-29T01:44:34.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n102",
       "headline": "Dólar cierra esta semana a la baja en S/ 3,4550: euro también continúa en caída",
       "summary": "Dólar cierra esta semana a la baja en S/ 3,4550: euro también continúa en caída",
       "source": "Infobae",
@@ -67,13 +121,23 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n84",
-      "headline": "Declaración oficial del proyecto de criptomonedas de Trump tras la crisis: Proporcionaron un nuevo nivel de liquidez",
-      "summary": "Declaración oficial del proyecto de criptomonedas de Trump tras la crisis: Proporcionaron un nuevo nivel de liquidez",
-      "source": "Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfMW9jNmhtU3VMTnBvOHBUbkxxVDRuOWFoajd3UGdtMmVmNGp5YnNveGFRRHBpSWxKcFN2ZGZvczlmck1UZmFJR3VaQWpmVWFSY0xKeEFtMzJLTkY4eHc?oc=5",
-      "datetime": "2026-11-28T21:31:20.000Z",
+      "id": "n25",
+      "headline": "Rebote bitcoin: por qué el Nasdaq y los ETF deciden el próximo movimiento de la criptomoneda",
+      "summary": "Rebote bitcoin: por qué el Nasdaq y los ETF deciden el próximo movimiento de la criptomoneda",
+      "source": "Merca2.es",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IOF9WR3A4bGhPNEpkcVNtMTNON1dVTlpxSGVyWmhERWo1UGdzV1RXRzRMVWFfcFdJdmtBRXJqOU96ZnMybWZkVnJGU3cyWDJSdXFMQ1FEVUR6M0VzZTFTeGJPZnl5Qk92THotS1FfMkltSmVDM2c?oc=5",
+      "datetime": "2026-11-28T19:51:46.000Z",
       "topics": [
+        {
+          "id": "renta-variable",
+          "label": "Renta variable",
+          "scenarioTag": "Renta variable",
+          "glossaryTerms": [
+            "Volatilidad",
+            "Diversificación"
+          ],
+          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
+        },
         {
           "id": "criptomonedas",
           "label": "Criptomonedas",
@@ -82,46 +146,10 @@
           "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
         }
       ],
-      "isNewScenarioCandidate": true
+      "isNewScenarioCandidate": false
     },
     {
-      "id": "n19",
-      "headline": "Ran Neuner: Bitcoin no será la inversión más rentable del próximo ciclo alcista",
-      "summary": "Ran Neuner: Bitcoin no será la inversión más rentable del próximo ciclo alcista",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzNCdTNXdGpSYmFyTEJSNW1rdVJha01PWXpxTVNsNUNqb0ZHOXhkMzdKZWlPR0F4ak8xWTkzeWdXTGNiQlhPODNWN0M3UktaaDlGR3BvMDd2MkxWWE5nTXNwSjdCUDd1MVVET0N2X0pXS2tiLW1HMnFpNEhTR25UZlY2N0xIcWFmNzg5QnFZNXYwb1RiTElrTzlzaw?oc=5",
-      "datetime": "2026-11-28T20:34:45.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n92",
-      "headline": "El fundador de Binance, CZ, podría demandar a Netflix por su serie sobre FTX",
-      "summary": "El fundador de Binance, CZ, podría demandar a Netflix por su serie sobre FTX",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tdGZFS1RQSWJFM2cwdnlkdE1QWGh3eEhvUVZTd1k1OUN3VUNfU09lQkVUZThrSzVaOWs0c09HQWF3MWZMUW5JZU9IUUduQ0dTME92QWtBaHpvdFNpc0d3ZFpPcXBzUXZ3YlplNkVGbk5mZ2dlQklVNmhHdw?oc=5",
-      "datetime": "2026-11-28T20:33:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n60",
+      "id": "n73",
       "headline": "Por qué Darius Dale cree que un desplome bursátil castigaría más a Bitcoin",
       "summary": "Por qué Darius Dale cree que un desplome bursátil castigaría más a Bitcoin",
       "source": "Benzinga España",
@@ -149,27 +177,7 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n112",
-      "headline": "Dólar oficial sube 4,42% en noviembre para cerrar a un precio vigente de Bs.928,55",
-      "summary": "Dólar oficial sube 4,42% en noviembre para cerrar a un precio vigente de Bs.928,55",
-      "source": "Banca y Negocios",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbXRZZnplM0Z0anFxUk8xMDdmZjI2dGxvNzlFTU96ei1xTnlRRDhGNkliS0o2WjRTRFR0emk0cUwwVXVVeFdPZVFVWFpkbGNtcXJRVXBWZU5PRUpkS1lfVm8ycDJ3SmtqTVRyRXBOZzRDTWo1SGZMUExud1VhQlVCZThKaU5UNzNVZ2lreFo1SWU4aWVaRUNLQ01sM2prWE44WVJvMHlpenBZWVFNX3p6dQ?oc=5",
-      "datetime": "2026-11-28T18:02:31.000Z",
-      "topics": [
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n35",
+      "id": "n46",
       "headline": "La M2 global cae 0,8% y reaviva el temor a más presión sobre Bitcoin y las acciones",
       "summary": "La M2 global cae 0,8% y reaviva el temor a más presión sobre Bitcoin y las acciones",
       "source": "DiarioBitcoin",
@@ -197,27 +205,27 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n107",
-      "headline": "Otro giro en el mercado informal en Cuba: Así amanece",
-      "summary": "Otro giro en el mercado informal en Cuba: Así amanece",
-      "source": "CiberCuba",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbGhZalJBcG9CcjFfclNpNTZDM3hWZ0dqRXctaklLRXR3RjAtRmhsZHZkMHJ0MUlteGNsaVpLbC0zd3BDdnhvSGlHRHoyUnZHUzAyOWhZNzZSMU95cnN3TW1ZSWlnLTI1QXZ5SWdHSm9xQWJZVHJuTWVUYWpObVhXemFwSDhVY1JKUGM3UjJJdmtLSlFlc2h3cVNvS2szYTl2VXl2ZXl5Vm5YMUE0ZGU4eEFKekYwRXo20gG4AUFVX3lxTE1saFlqUkFwb0JyMV9yU2k1NkMzeFZnR2pFdy1qSUtFdHdGMC1GaGxkdmQwcnQxSW14Y2xpWktsLTN3cEN2eG9IaUdEejJSdkdTMDI5aFk3NlIxT3lyc3dNbVlJaWctMjVBdnlJZ0dKb3FBYllUcm5NZVRhak5tWFd6YXBIOFVjUkpQYzdSMkl2a0tKUWVzaHdxU29LazNhOXZVeXZleXlWblgxQTRkZTh4QUp6RjBFejY?oc=5",
-      "datetime": "2026-11-28T16:50:47.000Z",
+      "id": "n12",
+      "headline": "Así quedarán las pensiones en 2027 con el nuevo cálculo del IPC: la cuantía de las máximas y medias con la subida",
+      "summary": "Así quedarán las pensiones en 2027 con el nuevo cálculo del IPC: la cuantía de las máximas y medias con la subida",
+      "source": "Las Provincias",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzczaTFaZWpKeVA3VjBBcWl6cmNuU1VZVC1mYmk1VEdvTGhneU0wemxKcnBma3RBbm5lT3o3dV9uSDdqUk1LQUVXRFJLSzVjYXNqZkpyQTFVcnFkVnctYTV2RTZJVTZzZW1jTHREYnBhNHA1Y0ljNVJOQlVvdWdxMWdKSGNuZmNZMThLeFJCa3VOTFhtTkp2aTZzdzJlUVFQbGJxVEw1TVk2enpXcnluY1FwZmFfUXBCUTZyMtIBwgFBVV95cUxNbkZ2UDBiVVgwbTRfV010Y2ViazlXT191YXFYZm1QUDFNV0pSa3NLYW9yeDg2aHpSTDNseFB0N1VPR09ScEdkWTd0TGlDNHZWdkxRZE5qN2Z0ZUU5aEpsN3UwRE1PNDR2LThlWm5aRlJUWnhRZElFZTJ6Y0xoS2tPcjB5dW43VmNUM3NQVkVxSEo3a3Rad1JxQUhHWWlic0gwRmR5bUlZdDlBcmpLdnZJSENhREVhQU9JcERleVUtYWZCdw?oc=5",
+      "datetime": "2026-11-28T16:17:56.000Z",
       "topics": [
         {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
+          "id": "inflacion",
+          "label": "Inflación",
+          "scenarioTag": "Inflación",
           "glossaryTerms": [
-            "Riesgo de divisa"
+            "Rentabilidad histórica vs. futura"
           ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
+          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
         }
       ],
-      "isNewScenarioCandidate": true
+      "isNewScenarioCandidate": false
     },
     {
-      "id": "n4",
+      "id": "n5",
       "headline": "IPC de noviembre al 4,1%: claves de la bajada de la inflación",
       "summary": "IPC de noviembre al 4,1%: claves de la bajada de la inflación",
       "source": "MUNDIARIO",
@@ -237,7 +245,7 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n102",
+      "id": "n100",
       "headline": "China y Brasil desafían a Trump por la nueva suba de aranceles",
       "summary": "China y Brasil desafían a Trump por la nueva suba de aranceles",
       "source": "Política Argentina",
@@ -278,27 +286,7 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n111",
-      "headline": "Tipo de cambio del USD hoy, 28 de noviembre: Los bancos venden USD a alrededor de 26.000 VND. ¿Deberías comprar USD ahora?",
-      "summary": "Tipo de cambio del USD hoy, 28 de noviembre: Los bancos venden USD a alrededor de 26.000 VND. ¿Deberías comprar USD ahora?",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclhyODB1WDFJZWQyckwzcFRCcFRVY0Zkd0JyQUxmVE0zak9NUkhjcnIyalQ3VXU0VEJweUI4RVhzMm1QdC1UeVdiZks3UzRqaE5XMnVQcXNHVHNkN0dTczA5cTBtU1k2S2hReXg2OTVMWnBWNHk3SUV6Ql9aTGczMEptX055MGNSZjFjbUlfay1UVjF1d1B1MVhIV0paQW1WeU82TmtIakdfY1E1c3had0stTW9hSmVUeThQeDZ3?oc=5",
-      "datetime": "2026-11-28T06:34:25.000Z",
-      "topics": [
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n98",
+      "id": "n96",
       "headline": "Trump resucita la guerra comercial contra China: una ofensiva de aranceles y chips que golpea también a sus aliados asiáticos",
       "summary": "Trump resucita la guerra comercial contra China: una ofensiva de aranceles y chips que golpea también a sus aliados asiáticos",
       "source": "El Mundo",
@@ -327,7 +315,7 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n57",
+      "id": "n72",
       "headline": "Bitcoin recorta pérdidas cerca de los 59.500 dólares tras una semana volátil",
       "summary": "Bitcoin recorta pérdidas cerca de los 59.500 dólares tras una semana volátil",
       "source": "Investing.com España",
@@ -354,7 +342,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n99",
+      "id": "n98",
       "headline": "La guerra comercial de Trump contra China ya apunta a sus socios y amenaza con arrastrar a Europa",
       "summary": "La guerra comercial de Trump contra China ya apunta a sus socios y amenaza con arrastrar a Europa",
       "source": "Elplural.com",
@@ -383,34 +371,27 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n64",
-      "headline": "VTB abre la compra de Bitcoin pese a las sanciones de Estados Unidos",
-      "summary": "VTB abre la compra de Bitcoin pese a las sanciones de Estados Unidos",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0RVVUlFSUk0bVlCNWRJbFBDeG1DUm1NaWNNakhlZzJrTXBRaUVVckFOSEVnS1Fnb2RKLVR3QjMyaFh3alp0VFJ5VzVUcXhXYkdxS2hBenI3SENBRGFqTFlFREF0TGJ2SHhHblV6RmhNMGZTWTVRc2pKS2VGZWVzVVRQU3BmOXdFS2NRdThJNEVCMjVDYVNtZTB1V0VhN0VDS1Vpc2I0elRXeFZqNmlR?oc=5",
-      "datetime": "2026-11-28T02:29:29.000Z",
+      "id": "n101",
+      "headline": "Cierra el mercado informal en Cuba con un cambio en las divisas extranjeras",
+      "summary": "Cierra el mercado informal en Cuba con un cambio en las divisas extranjeras",
+      "source": "CiberCuba",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaDlzUFhpTlRNSEwwOFZGMUN0QUdQZXBrUlU2ZmF6eHlNdEVocU5CN1RiLVpqdnVDZjNkUloxRkRLdmxuaFZMWjRKcFlENTZhNVBkekUxNzJmVlE3TGw0Y3daRkhwNXV5TndheU90YmgtZHRwTTRYaTZTcjZ6VzAzX3BXeTRfQzA2cTB6NUx6ZHdleTktZ2RWUTBEcWg3NXFzUWhJQkhfQWpqVV8xd045d196NnVpbjY30gG4AUFVX3lxTFBoOXNQWGlOVE1ITDA4VkYxQ3RBR1BlcGtSVTZmYXp4eU10RWhxTkI3VGItWmp2dUNmM2RSWjFGREt2bG5oVkxaNEpwWUQ1NmE1UGR6RTE3MmZWUTdMbDRjd1pGSHA1dXlOd2F5T3RiaC1kdHBNNFhpNlNyNnpXMDNfcFd5NF9DMDZxMHo1THpkd2V5OS1nZFZRMERxaDc1cXNRaElCSF9BampVXzF3Tjl3X3o2dWluNjc?oc=5",
+      "datetime": "2026-11-28T01:14:30.000Z",
       "topics": [
         {
-          "id": "geopolitica",
-          "label": "Volatilidad geopolítica",
-          "scenarioTag": "Volatilidad",
-          "glossaryTerms": [
-            "Volatilidad"
-          ],
-          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
-        },
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
+          "id": "divisas",
+          "label": "Divisas",
           "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
-      "isNewScenarioCandidate": false
+      "isNewScenarioCandidate": true
     },
     {
-      "id": "n96",
+      "id": "n95",
       "headline": "¿Puede un detergente depender menos del petróleo? Unilever prueba alternativas vegetales",
       "summary": "¿Puede un detergente depender menos del petróleo? Unilever prueba alternativas vegetales",
       "source": "ExpokNews",
@@ -428,7 +409,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n20",
+      "id": "n19",
       "headline": "El Nasdaq y los ETF tienen la llave del rebote del bitcoin",
       "summary": "El Nasdaq y los ETF tienen la llave del rebote del bitcoin",
       "source": "Expansión",
@@ -451,6 +432,43 @@
           "scenarioTag": null,
           "glossaryTerms": [],
           "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n24",
+      "headline": "El precio de Bitcoin cae por debajo de los 59.000 dólares mientras Anthropic se suma al repunte de las acciones tecnológicas",
+      "summary": "El precio de Bitcoin cae por debajo de los 59.000 dólares mientras Anthropic se suma al repunte de las acciones tecnológicas",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yalZyZDVabWtsbHZSYXBSbW9RWFBGWEd1TzFDcU9HUWoxSjZNOHc2M1JGWWhOT2s5ZjBhLWd4eVg1SEotdjF6TEI3U3ZTVkU3cXZ4Z2ZaZXJkOEJ3bEtJQ0FNM2doRk9LSmxIeHdQUQ?oc=5",
+      "datetime": "2026-11-27T16:48:51.000Z",
+      "topics": [
+        {
+          "id": "renta-variable",
+          "label": "Renta variable",
+          "scenarioTag": "Renta variable",
+          "glossaryTerms": [
+            "Volatilidad",
+            "Diversificación"
+          ],
+          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
+        },
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
       "isNewScenarioCandidate": false
