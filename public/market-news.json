@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:45:57.373Z",
+  "generatedAt": "2026-12-12T04:50:30.265Z",
   "status": "ok",
   "feedFailures": [],
   "coveredScenarioTags": [
@@ -11,149 +11,12 @@
   ],
   "articles": [
     {
-      "id": "n99",
-      "headline": "El petróleo desinfla su prima de riesgo geopolítica",
-      "summary": "El petróleo desinfla su prima de riesgo geopolítica",
-      "source": "Expansión",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1kxSUxoTy15U3c1TVgzTE4tdFhYZHA2ay0zNG5nTG1kODh3RkF2a1dNR2d2TzdSbWozUEl5NGUyaExNM1VLYlUwVEp6N3BOWlBWTkJ0bEwxU2RkdHVjZDZOUmRIOWZMNmUydzRKNEpiODRSbDI5eU05LWNUU2xwQ1dfV3V5RUJISXF1SGlnMy02eXBGNTZpWlN5OU1qLVpjUDRzNkFNeTBoaG_SAZgBQVVfeXFMTW1MTE1YOEhwQUZTakM4Y2NkVl9Hbzkzdk1xSEx6RmxIa3otYUhOOTUyQWw1MXRwZW9Mc2RrMTVMbEZ2cnFrSmY0cGR0TGRNMnlhUTkwWjR4dnJoWll5enhUVVFyVGo4RXJuQ0FMay1lY1l3TVJQaFROcHJvUzg3VW5FUVNwQVg0cUdkZzF6UF9CdzNvYWs5blQ?oc=5",
-      "datetime": "2026-12-11T08:32:22.000Z",
-      "topics": [
-        {
-          "id": "materias-primas",
-          "label": "Materias primas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n65",
-      "headline": "Coinbase activa su plan para proteger Bitcoin de la amenaza cuántica",
-      "summary": "Coinbase activa su plan para proteger Bitcoin de la amenaza cuántica",
-      "source": "Cointribune",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3BzS1R1b2RNTFdrYWxLYkdFZzZfTUhENVB2UFpsWjY4QzdDRDJ6TVNIMk9GWG1HdFhsVDRTSnljbndBZ3B2aVg0M3NCbVNLdG4zcWRBZHlROHNmQk5mbFdzTmdGYVdqVE84Y3RmMWxtcVVkcEJYV2RLTUJjRzlmdS1fMkg0WGpZVGZZV2ZfaElxX2taZlpRS0tESENoY3RzMFE?oc=5",
-      "datetime": "2026-12-11T08:20:16.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n108",
-      "headline": "China y la UE elevan la tensión comercial con el nuevo escudo económico de Bruselas",
-      "summary": "China y la UE elevan la tensión comercial con el nuevo escudo económico de Bruselas",
-      "source": "El Boletín",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaExPRm8weklVUzZlTTVmWWNTVDhRM3NtRWhiV2xObEdvS3lSNjdwNDc0dkZ5d09paDNkVFN3UjNWTDU4eHkzYWZ4aElQOUFZZzZKT0pVVlczSVhvR3I3SDFSRDlzMUt4Q1dzRTdGRndENzZVWlZPMnlMUmF2QnBzUXZfT1pCWDVFNjFLTy1UTkJaQmdEeFJ3emd5OVhPZVpPaFd4QXlBdlk2b0dJLUpN0gG0AUFVX3lxTFAxYlBvcUU3VWJickhBbThfNFdoMnJXUlFGX1F2VTZPY2h0MmZXNnZFYzZ0VFBPMjU2ZFVpV1pHZm5DeWRXR0NWOE94SVdKVjFQZUpBNWNkUkZLUjRfdXpLUHRpaFE4QUhIcFBfNHc3VWxPSG5acU9wY200dEN6ZkQ5b2Jhd0g0TE5NZVdmRDZ2YzhtRmZwNG1RQ2RrS1Bub2NLM19pZGhlSi1UUDZheHRlZDBXWg?oc=5",
-      "datetime": "2026-12-11T08:09:02.000Z",
-      "topics": [
-        {
-          "id": "geopolitica",
-          "label": "Volatilidad geopolítica",
-          "scenarioTag": "Volatilidad",
-          "glossaryTerms": [
-            "Volatilidad"
-          ],
-          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
-        },
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n48",
-      "headline": "Bitcoin, el rumor cuántico y la FED: claves de la semana cripto",
-      "summary": "Bitcoin, el rumor cuántico y la FED: claves de la semana cripto",
-      "source": "Observatorio Blockchain",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkpqZVE1VHkza3ZKMTRQZ0RmaDFwWmVEeTJxSi1LdXQ0T2FjUlNYR3JSNnJVV29Xb1djRWV3YTVUcUZ3Wng3ejEyYkdfdkFFRVNYLUNOMXBtVmt3aTB1bnU5QXlNSTRMb2dCcVlkY2xBenpzTHBsanN5VC00YmJhcUt2WG5fNjRtdmMxNlF4SWxwa00?oc=5",
-      "datetime": "2026-12-11T08:00:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n58",
-      "headline": "LEO sube un +1,81 % frente a la dirección diaria de Bitcoin en los datos de CMC",
-      "summary": "LEO sube un +1,81 % frente a la dirección diaria de Bitcoin en los datos de CMC",
-      "source": "CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ya2lHSkRaTVJzaDg2VHJsZGNtZjN1SkpYdzQ1eGZ2VTNSREJMeU9pcGhrRXRINFlTX0ZMUXJKNEFRSzV1NWNka2hOMG9jaDdfWHBFVDdweXQ1RVpzSGdzMzhvVDYyWlZOeDIxOUFGWGlTNndR?oc=5",
-      "datetime": "2026-12-11T07:33:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n89",
-      "headline": "Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness",
-      "summary": "Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness",
-      "source": "tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb0ZRVUFVQ3VSdURTbXY5dU9TUmpROEhHNGJJQk1xc19PMnBnbGZLYUM5YkFhYjYxeGs1QUJiZy1xcndYT1UxRDdtM1dwSkZkT2xObmlyYjJFMmxkektueGJaN09OYVE5UzJ0a3VRSF95VWRPamUtaHJ4cDVvd0FUQlJhU0hnSGR4Qlg5d3E0WWd0SXBDZExjRENGNDExbF9BOXk0RGhEazNETmRMemNtWGhuOGdBc0djMWk1VGRtOS1wVWk5UWxja3IyR2REcVE?oc=5",
-      "datetime": "2026-12-11T07:23:08.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n25",
-      "headline": "Cripto Hoy: Bitcoin, Ethereum y Ripple en riesgo de sufrir nuevas caídas",
-      "summary": "Cripto Hoy: Bitcoin, Ethereum y Ripple en riesgo de sufrir nuevas caídas",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGItSEZJdGsyMVEyZ2FlbTlpNWh6WndTRkdWNTRGbnhwc2o4UjBNclJpSFlISkhwdl9kNUxfZ2VJV0g4TXNvS3FkVGU1MThZRkQxN1dSUl80bTM5ZFVvN2ZsLWlfTTJiVGJSTVNxbFhFTHJVcHVKdEtRcWo0b1YySWV6TjZYSTBnMFY5T05uRURBbl9tU3ZCRTNBcllwZi00VkJlOVJYTUh3MTFDWEVJcVlBVGJSRVN5akZVdkpvRXhVSmlWbXBRUk4zS2RPVFd5Mkc2RTlFQ0VUUQ?oc=5",
-      "datetime": "2026-12-11T07:12:57.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n113",
-      "headline": "Cuántos euros me dan por un dólar este 11 de diciembre",
-      "summary": "Cuántos euros me dan por un dólar este 11 de diciembre",
-      "source": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnBPaWxGTnczSmZYQTIzM0JDMzJxTmd3cDQxWVBFRkZwZmJyeHJDbWctSWJLRjluVFk0bTFoS2lQbk9IWVhmQ29hUzRsTnJCcjdYNFBXNjJ2TlQtTVlFTEJIcUhXYlNVZ3paQVVqYmhFdTdqQU44MEVrYXZTbzF6Zy1ta0I2d0ZoV3RNcVliRkJlb01BOFREUlBkX3dGQdIBuAFBVV95cUxOOXJSSTBlbzhvcXhDbGRvckxHZlVDckliMHFnMnVhRG9fYjd1emlNX0dxOG9MbUxHRW1VQWlnc2p0UUxrbF80QlFNUVZpT0lIN2Q2N1p5RVY3VGtiX2tzcVlOLV9jS25fN2VmcDlWTUREZ0h1MDlkemgwQWlpRUJFUTJ2WWF6ZVFxWERxaGM3b1U5YTNla2JVMlRWblNoeVp0TjlKVUVTc1BrZ014SEhrd2RPRHZvX1BD?oc=5",
-      "datetime": "2026-12-11T05:16:00.000Z",
+      "id": "n106",
+      "headline": "Guía para invertir con el euro a la baja: los valores mejor posicionados para aprovechar el efecto divisa",
+      "summary": "Guía para invertir con el euro a la baja: los valores mejor posicionados para aprovechar el efecto divisa",
+      "source": "Cinco Días",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLXFzSVk1ajdwTnlNVzcxZ3dpZnFvZkxmelY1d19NSXd3WWZCMkZ3WjZ3OGxkbkpOTUcwN0ZNa3E2d0Q0WlpyUDJQMUI0Rms1M1hNcmxZQVplR0dpM1FaaTlyT2lwaEVwOGM2WGFaV2otUWo5VjlHZWNLei01X0NtTkViSm0xVGJybTY3UFFpMFh1YVU2YVFIRmxFdU5KRUFLTXozTlZjaFkxS1BqcE9DM1hUaWtEYlBSNTlDNWdqNk1yOHFLTUhrNE5MU3p4Nml5b0J5SjlIbTJaY0t4Ul9FTnh5T243WGtzWjF5ZzdQaktNNWJxQnFuWTNsUWxHSDDSAZMCQVVfeXFMUEV5N2F6ZEIyWWZfcG91RTEwUjF4dEhVSWFLcEZ6aWl5ZVpaZEFPTTFmNmVla2JKdnFEV01PTUl1N2ZELUVkZUZuN2hPNmtyNjRfYU1oTEJzMTN2RE5LV1dSejZnN1VBbWh1eVgtUENrOF82dnBqZkZ2QnpmWnhRVXRuTGVUM2tCbHp3Y01DN2dQYUNlR1k4NDB1NHZyMnpEZGgzRjZ3d3M0SjA0WklsZ0hRVTRXSXNYSUNMSjFVR00ybzBhdEs0SkkyUjdoY29hQTZxSXNDcFlFMF9KdGdZX0Q3ZDJOb2NaR3BLWC1YS0tWRk9uX0Z2cnBBdWtsaHJod3ZlMGdKY05yYXRhZ1FfTnNOMFE?oc=5",
+      "datetime": "2026-12-12T04:25:00.000Z",
       "topics": [
         {
           "id": "divisas",
@@ -168,22 +31,67 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n27",
-      "headline": "KuCoin califica de confuso el plan de sanciones de la UE y afirma que nunca se le escuchó",
-      "summary": "KuCoin califica de confuso el plan de sanciones de la UE y afirma que nunca se le escuchó",
+      "id": "n68",
+      "headline": "Los ingresos por minería de bitcoin alcanzan un mínimo histórico, lo que aviva los temores de una nueva ola de ventas de BTC",
+      "summary": "Los ingresos por minería de bitcoin alcanzan un mínimo histórico, lo que aviva los temores de una nueva ola de ventas de BTC",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVXhCek5vNWZId2VBc3BLUE4tWmxBWFdiQVY5eEY4MlNGU1J3MjdHZG8tLXczVnRFbXNMQ0s1NjNBcGpDd1dqdThyUW9JMEU3U29GWXZoSVlONk9nWF9XM3BmcEdWOEFEVm9VaVdmWGN5bkNjZ2l0Vzh4RDZqWDlKR0NJNDlJcmtBV1dLTWdhelV3eEt3WWhvcmJMeVNqaW8zV28xVTVOZWhSV0gxYXdxcXJLbDVkQ1VIQnVGMTBCNGZNcFpJS0hYSU94aGc0QXJURnRyWGRfcDAyaVpwLXVCNDZhbXYzYmdWSzdocEMtX2Q?oc=5",
+      "datetime": "2026-12-12T03:30:54.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n64",
+      "headline": "Goldman Sachs abandona sus planes de lanzar un ETF de ingresos premium en bitcoines",
+      "summary": "Goldman Sachs abandona sus planes de lanzar un ETF de ingresos premium en bitcoines",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmc1TklNUlI4SFhEcVhseUE4VXZ2X0J1b19NLVJ1ejZycVYtbFd6M3RBYVk3c2NuR0FyTkNwYjNQUi1FS0JXMkdJTWxuT1JLVllxNlo4d1BtSnZ6aVo2TnhBYTZVQWE4cmltTGU0WEZvS3dqNHFKcV9YczVNZFhrRThtM1NqTmpNT2pHT1NHU0RhY292Skx3TXIzVmxra3NPeFh0Sm13T3pVV29ScDBuWXhHNjVTbk1Jb2VPZA?oc=5",
+      "datetime": "2026-12-12T00:30:54.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n59",
+      "headline": "Trezor: Bitcoin por fin cuenta con propuestas cuánticas, pero la verdadera batalla se libra por las monedas de Satoshi",
+      "summary": "Trezor: Bitcoin por fin cuenta con propuestas cuánticas, pero la verdadera batalla se libra por las monedas de Satoshi",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT2JHUWhsSHcySWRNYlpZQ05hUVNtZjJrZ29IWm1zMjV3R3JDZVRrSWJmbjFrcGYtZ1Y5eUJpTGRWZzE3RU1XN2ZEb3d2bkpvajMyY1F1Q0lyVzMwZllCd3dUM1ZRTWpqTWVnYWlvOWFvZV9hQ19wdDZFVUFTc2tQTTVIazJubW1XWS1ySWlKS0Y4RldRMDdZZGZkMElldGFjSEJXQVpHbi1TVUxsSXJtVkIxckV4X3NJT0VPaGo0djZtNm9uZ0JVcFdQRmoyZno0NS1ZdWoyeXk0ZXdFRnFVakU0X2N1d1pSWHJ4NmI1UnJSUWNEUFN0Vzhn?oc=5",
+      "datetime": "2026-12-12T00:10:55.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n32",
+      "headline": "El capital riesgo cripto afronta su hora de la verdad en 2027 después de que la IA acaparara la financiación semilla",
+      "summary": "El capital riesgo cripto afronta su hora de la verdad en 2027 después de que la IA acaparara la financiación semilla",
       "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnNFS3JISHpfeG9aaDM5allNZlNtVmo1M1RVZXgxYlhxVEtRTUZ2dkRVM0NuQ2M4WUExb2Q0UVcyX2ZVVTJvVU9TSjhnNVNTS09aTlZqcThjYkhrMGJaYUhpbnlVUS1FdTd3N1dJT1lTa3ktT2VLREpEVFpud044Y1gxZUo4U2RUdHFwSU5leDJ4R1lnQUpmOV9LcFhZa1MyYjMtVUl3M3c2ZXA2LVdGOHZ1cHM0dw?oc=5",
-      "datetime": "2026-12-11T05:09:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQTRmcUd3S3dmb3NlSnFJSlBJT0l3WlVvWkxhRjN6dkRyWUFTbVhibjFSVk9YYTBJa1JmNC00N2ZvZ1VMak90Sjk0bElwcDRWajV0RWxhQXBoRnNoM1FZZXJGVHNValdjWlBBZjhUUndYVFBxYTlweGYyMlotem51eGJqZjRrSDIwZ01xOEJya0E1WDdQTC1QcnBoUERPUjhDZ21XS3Q5Z2JSUjh4T0FOTEN5WQ?oc=5",
+      "datetime": "2026-12-11T23:38:01.000Z",
       "topics": [
-        {
-          "id": "geopolitica",
-          "label": "Volatilidad geopolítica",
-          "scenarioTag": "Volatilidad",
-          "glossaryTerms": [
-            "Volatilidad"
-          ],
-          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
-        },
         {
           "id": "criptomonedas",
           "label": "Criptomonedas",
@@ -192,42 +100,15 @@
           "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
         }
       ],
-      "isNewScenarioCandidate": false
+      "isNewScenarioCandidate": true
     },
     {
-      "id": "n104",
-      "headline": "El petróleo retrocede mientras la Cámara de Representantes de EE.UU. vota de nuevo para frenar la guerra con Irán, pero el Senado es la verdadera prueba",
-      "summary": "El petróleo retrocede mientras la Cámara de Representantes de EE.UU. vota de nuevo para frenar la guerra con Irán, pero el Senado es la verdadera prueba",
-      "source": "investingLive",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQOVpaQjBfeFFjTmZGMDBpSjZPTGZ4NTBXTXFjUktoVzk2N1pQa2JrcjBKN2FHX0RsQlFjUk8wWm1kcy1RLVNqemk2WXh0TG5uVm9yV0FndHZTd05sZlBfU2hFQ05la1lXRGhwX3QxcWVzaGdJRUpJdHh6cXJhOXBObEFjOXF4SGhlR0toRXNMTkUwQUMtLWFuQmdiNVB2UDkyMVNoVUd3NFVqZURFTVdiWnYxZUxzUjVDUGFISGhKamRjeDRId2N5WnNUbi1Gb084UkdrWk1iQ25TdkVWUUlGNV84SVdHMFVPNzN1RGJBSDZJclFmZE80cEh5SVBINlJJLXo3SDdKYjBucjVIV3dnYUlpQWJyMWpERmZydWlRVHo?oc=5",
-      "datetime": "2026-12-11T04:19:19.000Z",
-      "topics": [
-        {
-          "id": "geopolitica",
-          "label": "Volatilidad geopolítica",
-          "scenarioTag": "Volatilidad",
-          "glossaryTerms": [
-            "Volatilidad"
-          ],
-          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
-        },
-        {
-          "id": "materias-primas",
-          "label": "Materias primas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n73",
-      "headline": "El gigante de la alimentación y las bebidas Nestlé confirma una filtración de datos, mientras los piratas informáticos exigen 80 millones de dólares en criptomonedas",
-      "summary": "El gigante de la alimentación y las bebidas Nestlé confirma una filtración de datos, mientras los piratas informáticos exigen 80 millones de dólares en criptomonedas",
+      "id": "n57",
+      "headline": "El precio del bitcoin cae por debajo de los 46 000 dólares mientras los analistas advierten de una nueva caída",
+      "summary": "El precio del bitcoin cae por debajo de los 46 000 dólares mientras los analistas advierten de una nueva caída",
       "source": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOOUxFRWo3LW82RUVGcXZXdy1kV3RsN1pScFpYXzV1bkkxcXpNVFVxQktHNFNDX0xab2kwX2VUT1lNNnEzWC03Y0FMSldWLWNSZmN0ejRMWFdiNnR4bGFGWmQ2M0pBXzczMlhqSm14VWpITFk5T3lJeU5QTm1CemhsRklHZDBYY0VIdWUxaVFfZ21MU3FHSlpOMkdET1JiVHhhU1pfbVp6Q2ZsZkd0R19EcnRzVF9QWUMzWlRWbEhkR0s5Q0xVbW9MelVUSzhTQWJwTHdMLV9jeWdJYkd2aHRCbW9Yb0Vab1JDbDhBR0pqdmZDc2JfaXZMbGJFV2JWaU1Ta3g5NUlIWmlJV0huR1h5WVNhTGg1ZjFjNWc2V0RZSk1nQkMtN1R3Q2pn?oc=5",
-      "datetime": "2026-12-11T02:35:55.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbHBQcDBUWEZYRi1WT3RJLW16TmZlUmhHTklydlQzNE1yOFFXdTVUTkVvZzNlYkxBSnR1SnhMOTNxS3oyT1ljRmJTY1RLQjdFQ1B5X1ZGNWJqOXdMVUVIQjNqbGlpbG1sdml2ZUFtZkt5ZkRFaUR3eURhTzJvU0dKNEM4VXZpYUFTSGFKeXV3aldjYThLUHRVT3UxQk1KSmh1WlZLSEZqajBTVTZCdE5TTEsyWk80VS1mbGdtZjdxUDhIVTVteG1UWlBhcTB4aXRiMVYwMzd5djZYbUhucWpucktkZzRpYWQtelE?oc=5",
+      "datetime": "2026-12-11T23:13:05.000Z",
       "topics": [
         {
           "id": "criptomonedas",
@@ -249,106 +130,12 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n40",
-      "headline": "Bitcoin cae por debajo de los 47.000 dólares, pero encamina su primera semana positiva en 10",
-      "summary": "Bitcoin cae por debajo de los 47.000 dólares, pero encamina su primera semana positiva en 10",
-      "source": "Investing.com España",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONVUtT2loazVYMFFDM2pZcXdWcFhqYmpXTVdKVk1fRThvQW9rZUFwbDJJMWdXUDlCcWRQV0FhTVNLRkNDcVZ1NzZJdjRiYnFjTExzVk9qZnFIUkN3T2hKc2ttLS1fanhuY3pvN2MtUlQ1RHN5Tk5uN1c5cWViaXJQVV9OTzJsdXJ6VTFWQ2VEZlpOX1dCNHpnb21KMEpmTERUSEFMakpZN09CQzl4UFV3bUIxTEhvRVpORlczanQ2YlcxWThGS0hxLUcydTBNZWplbm0xMW1hRkRKX3hfTENsWDZR?oc=5",
-      "datetime": "2026-12-11T02:14:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        },
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n109",
-      "headline": "Trump anuncia extensión de tregua comercial entre EU y China previo a reunión con Xi Jinping",
-      "summary": "Trump anuncia extensión de tregua comercial entre EU y China previo a reunión con Xi Jinping",
-      "source": "La Jornada",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWdqZDNOV0FjQktnZ01GX2gzckRORGhSUU1XVHdiWUNaaXFBZWtyNHFMSUN6VDRVd19uUGNBSnBpc2RhSGhPeVJ0YnZjYTRuNHBydFh0NnpNMlRWd2NaeGJoNzYxMVkyZGxVU3BCMVlBdks0bF81NjlvZkgwWG9lVE1XdHlQbFpYZFlid040YWoxOXNWdjhDTEhybGh1MGRDakdPUEJoVnBjNGp1cFhjUTRnM2gwTXZSRURuY2pMZTZhcDB6SmRNSy1YSFJVbEE?oc=5",
-      "datetime": "2026-12-11T00:25:00.000Z",
-      "topics": [
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n110",
-      "headline": "Trump extenderá la tregua comercial con China antes de la cumbre del G20",
-      "summary": "Trump extenderá la tregua comercial con China antes de la cumbre del G20",
-      "source": "Identidad Correntina",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcVNQS3hXdFR0UXhsOTlRd0xFVVRfbkgtb2t4UUl3ajVKbUxLQk42Z0hiZG4tQWdsaE5pSFcwUm04M2xhNk5CdDcxaDd6SDVuLUxmUXF0QTkwV0VBLTdyY1RiM2hHVHhFVUxSREk3R3VxNV9Qb1BnQmpZU1RhMUJmWGM3SWRZbXo1X1JiQ1RPakxnbk1DZVFrMFc2Z09yNmpMczEzcGhJTnJxVGp1bWQ4M2F6Z2NGSmFMOUJ1ZXJtdHJNa1Q3SHpr?oc=5",
-      "datetime": "2026-12-11T00:06:17.000Z",
-      "topics": [
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n93",
-      "headline": "Las antiguas «ballenas» de Ethereum mueven 133 millones de dólares en ETH inactivo a medida que resurgen fortunas olvidadas",
-      "summary": "Las antiguas «ballenas» de Ethereum mueven 133 millones de dólares en ETH inactivo a medida que resurgen fortunas olvidadas",
-      "source": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ2tjcnplZ1NtU04wR1kwN096QUYweVNNckpIVnFXdGJ3S1QzczJWNDlBNm5pckZVTjhLczZsUkM2QXhPVjVXT1FDUjBCQW5IN1NEMG9CYzBudUFVTDUtTEM3Tzh3R1RlNVNoaFRWY3czT3l3NjcwOW5CQTFWTC01Z2JmMmNsZ2piRjd3bXFqdThyWHllQUg2MHljWGpNcmd6X1FJX2Y1NXczNHdqNndpbmJoZ2ZkY2xFZkxici1YbXJWQjVWQmUwczU3UlBGVjV2YXFoWlFlZFlfRllaa1ZDVmxleXRjb2YxaU5pZXdJMDk?oc=5",
-      "datetime": "2026-12-10T23:45:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        },
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n78",
-      "headline": "El precio del bitcoin cae por debajo de los 48 000 dólares, ya que la subida de tipos de la Fed y el IPC del 3,7 % lastran los mercados",
-      "summary": "El precio del bitcoin cae por debajo de los 48 000 dólares, ya que la subida de tipos de la Fed y el IPC del 3,7 % lastran los mercados",
-      "source": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNR29LeVBZUnRkWUctNTNZY2FiaVNmZ2ZaZE12clgxbmhjV1hZREk5eXNBWnR1WlJiLThib3VNOWFGTE5haEVJMkdJY0xSTGlPODdwbk9DRFVOaEFaMC1GT19OUHJZS0VyNlotaXNFQjBjaUx6UjlxS25uei1GM1R0d01LRTI4UzNaQ2pYSUd3Vl9hSmp1QzFvLU12azRsazd2dGdIeGJJVFVUemhicll4Y3RZWDhEUlFvcWl1SExXRlhKbndjeHpmYXJxUmtpX1RKNERISVZwOGkzZWY1bGpJV0N4NVVRWHlyVTNCQ2Ezb0FvNm5EbE43clNmbnNuYldWQzRCdGMwSQ?oc=5",
-      "datetime": "2026-12-10T22:47:43.000Z",
+      "id": "n8",
+      "headline": "Inflación de noviembre: tras el dato de CABA, consultoras recalibran pronósticos y prevén un IPC del 1,7%",
+      "summary": "Inflación de noviembre: tras el dato de CABA, consultoras recalibran pronósticos y prevén un IPC del 1,7%",
+      "source": "Ambito",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlgwT09ZcDVxRENGeFdwMm9wVEl6WVRwUWFEYTFMNV8ya2V6czdETGo0ZkxkU2Nmbk1tM0hYZkhTT3lsYk01RDg4NVNIcmp1MmhYR0dfUFQ1bnE1NFk3R0ZhaEQtVE96d1VWSmZ0TGJobUMtdUdhMzZ5ejRaSkRJNEdfWGFfWDJ1OGxmUTNmQXlHU0wyWDc3NjdyQTlCSjZocHdVY1BYWTlEcTJaeHpjUVowVUc2bm5pYzJhNXJ6clhJREd4YmlydG5ld9IB0AFBVV95cUxQWHJjaEIxSnd3bGhQWTdwZlFzYlBDRl9hWElVZ3BrMlZaTW5TNG4xTjlRU1hfUEpPTllTVnZZQnd3N1RBbmNJOEl2Tmg3M1RUZjlRSWZmNjFSVmtQVXZfT1hKbXh0S2NvZ2k2akRhN3RsNUpzQXFiMnhEa1hqeU5hLUhHS25xY0owUFRDWnhNMmtfM21sc3AtbUhidmNDUWJQT1d1cThrMlNhR0doY1lPVF9UUGR0dGRSSHJKOThHa3d1UlVxbEdPLWVxY0ltTDFz?oc=5",
+      "datetime": "2026-12-11T22:42:00.000Z",
       "topics": [
         {
           "id": "inflacion",
@@ -358,89 +145,64 @@
             "Rentabilidad histórica vs. futura"
           ],
           "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
-        },
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        },
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n56",
-      "headline": "El desplome del bitcoin profundiza la crisis bursátil de la empresa de medios de Donald Trump",
-      "summary": "El desplome del bitcoin profundiza la crisis bursátil de la empresa de medios de Donald Trump",
-      "source": "Forbes Argentina",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONURUY1BOSEcxYmtMVEdhcGdyVE44LVRDblRYTWNvN3BBcjJ0RDJpNElrdzk1aUxDdWtFejR6V25UWUFNOHF1SDlQZXBEZkdUSlVFanVyXzFfaHVKU1ZBbVJ5cm9MWWNRd2UxVl9ZeDFndHV2YWN4eWRNeDF4UXp0empxV3BMazBiNXNxTmpsd01YVExNRVkyeDB6bnhEOEJQMTR5LW4tcm9jbmp2cHp4VHV1TW5nc093aWJrUtIBwgFBVV95cUxOazY4UlNEdkFYWWktNnFGX1hJcXltMENqc1QxSVc5VWllRVZZck5xTjZLM0x4b3lvMUJvcVJfR3BZTUI1MjRMVmdSMVFNQ2ZNWC1JOTRzRkR0YTdpZGlCQ2pCdklMSGgya3dObFY5NkFYMFZ3TFdSXzFRQ1pUTlREb0I4Q3NtTGJnUVgyN0FSb0pTdjJtSEV4TmZHUWRVZkhvRmcyNVNPVV9DcWpPRDhrZ21HcWgxb2o2NHJjVUM4NHdLZw?oc=5",
-      "datetime": "2026-12-10T21:00:00.000Z",
+      "id": "n9",
+      "headline": "Inflación de noviembre: consultoras prevén un IPC nacional del 1,7% tras dato de CABA",
+      "summary": "Inflación de noviembre: consultoras prevén un IPC nacional del 1,7% tras dato de CABA",
+      "source": "Rosario Finanzas",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFRXWUtkYURjOHdTX05VNTg1b3lIQTBCQzktQUp3VmJpYkdzZGloWFZDYWczQjdKSEs1M0ZheHM4NFBUNk5aR2RtRGZwVWVfYndmSHRKZEQzQjdnVHdUVldWSzJhWFlmV1BxVHhXejBlM1JtSm1XdzM5Z0FBRTk3Z2Rqdmo1R3AzVUxrYWhJbk0xMGpwdE5qcUd0b293N2pTdmhhUkV3T0VEREtHVGFEbzRDZkdJcFNvdWJ3?oc=5",
+      "datetime": "2026-12-11T22:42:00.000Z",
       "topics": [
         {
-          "id": "renta-variable",
-          "label": "Renta variable",
-          "scenarioTag": "Renta variable",
+          "id": "inflacion",
+          "label": "Inflación",
+          "scenarioTag": "Inflación",
           "glossaryTerms": [
-            "Volatilidad",
-            "Diversificación"
+            "Rentabilidad histórica vs. futura"
           ],
-          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
-        },
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
         }
       ],
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n46",
-      "headline": "Bitcoin y la liquidez mundial: lo que revelan diez años de historia sobre su desplome",
-      "summary": "Bitcoin y la liquidez mundial: lo que revelan diez años de historia sobre su desplome",
-      "source": "XTB.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQlJpMktlczZhWllmN3oxR1JSaE5uSmY5MnoxRjNFSUdiY0F4cFQxN01PWlhoQ0xaM2VjeGVSTFFJNG5DTEtVdkZEMmxYQ0lkTFpQYWo5QnFQNDJpU1JjVldxSVQtSkNGck14SXQzempJT0VMOC13NjhjV1BpSmpTUGZRQll6TWJRV25ueFNLOGFQbk4xZGVmc2Yya1pxdml0M1RlXzFWOUVsbWMtRDZDTDlJdHZZM0VZeERrS28wb2M4ZmRZa1llSG5JOEVveGRhVUVrNmhkMnJpTGVib3NZekNR?oc=5",
-      "datetime": "2026-12-10T20:53:02.000Z",
-      "topics": [
-        {
-          "id": "renta-variable",
-          "label": "Renta variable",
-          "scenarioTag": "Renta variable",
-          "glossaryTerms": [
-            "Volatilidad",
-            "Diversificación"
-          ],
-          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
-        },
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n97",
-      "headline": "Alpha Modus busca acciones legales para recuperar el control de 3.170 bitcoins",
-      "summary": "Alpha Modus busca acciones legales para recuperar el control de 3.170 bitcoins",
+      "id": "n80",
+      "headline": "River lanza custodia de Bitcoin diseñada para resistir ataques de IA e incluso una guerra nuclear",
+      "summary": "River lanza custodia de Bitcoin diseñada para resistir ataques de IA e incluso una guerra nuclear",
       "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHF1eXl1QTg3Z2locXF6TmJZTUhWNUN0NXdvWlh1bGdlNTRsS3phQWdQRjVFaldFZWJ4VGJreXhfdThiUi1PaWZ0dlZmLWNsZE9HaHVsSXNMakVLbm1tV0JmQ3o0UTAtcThsNjJYZFVDQjMxMkh6TFZBOGk3Y0NCTHROb2l3U3dUNXU1R2hLWlUwdkg4QWhzTElZbXczNUxNUTZlZXRVTzIxRlQyb2Nwcld4UFBKUVg4bEpB?oc=5",
-      "datetime": "2026-12-10T20:01:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ3NpZnItcW83c0VMTHFhOXdyb3QyMkVkNGJpYklxWHJ0UlFMdzFUbXZFYk11ZjZYMnRkNXc2VnNmcW5VS2pFNjdQUDFkdkVoWVpkSV85MGJ1V2doYXZGV1NKZ2dPRTdEM2xxVFM2WGk2LVhaTW9jRGhHYXA5WEFxR1RDQnVBTFBUbzlScXVYenlVNDRQNVIxVG9NWjkyckx6TVhPTWZSRU9LWkZxNGVmRk1teTBHdlVpRzhBQlZBTE9EdUdqTi0yZDdTdGN3a2VZZ2c?oc=5",
+      "datetime": "2026-12-11T16:47:49.000Z",
+      "topics": [
+        {
+          "id": "geopolitica",
+          "label": "Volatilidad geopolítica",
+          "scenarioTag": "Volatilidad",
+          "glossaryTerms": [
+            "Volatilidad"
+          ],
+          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
+        },
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n83",
+      "headline": "Los exchanges perdieron 28.000 BTC tras el desplome de diciembre: a dónde se movieron los activos",
+      "summary": "Los exchanges perdieron 28.000 BTC tras el desplome de diciembre: a dónde se movieron los activos",
+      "source": "Incrypted",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFg3NnkwQzNwSE40RFg2bDRpSXNQOGdNekloWHJ0UzNQbUxuc2luTGRyNUYyYmFZT1hzZ2ZjZWowbkxOMURVeVhZTGhNR2VlX3ZPVHBYUW80VlhOajFIZ2FwM2JzbGFIMzVHN05JeFdMOHNpQzhGMWs3dWYxclBHcm1TY3phOEp3VmxxWnRNVEJXd1Z0VXQwNEFibkxzZlZyajdSZ3Bqekd1NWdVZWw3UXlQcksxR0M1UVZOeldRcw?oc=5",
+      "datetime": "2026-12-11T16:05:42.000Z",
       "topics": [
         {
           "id": "renta-variable",
@@ -463,12 +225,12 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n3",
-      "headline": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "id": "n2",
+      "headline": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "source": "Reserva Federal (Fed)",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "datetime": "2026-12-10T16:45:00.000Z",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "datetime": "2026-12-11T16:00:00.000Z",
       "topics": [
         {
           "id": "tipos-interes",
@@ -482,6 +244,211 @@
         }
       ],
       "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n7",
+      "headline": "Inflación CABA 1,6% en noviembre: Expectativas de un IPC nacional menor al 1,8% del REM",
+      "summary": "Inflación CABA 1,6% en noviembre: Expectativas de un IPC nacional menor al 1,8% del REM",
+      "source": "Rosario Finanzas",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0haU1ZaTldycXFmZWtFeGVod1ctbC0tQm5qUGEzRmp1YUxFSF9GWU5GeDBkR0MwNW1BYTh4d1FUMkhtZ2xNcHZ3cnd5YlFfamtQQVlNS1hzMEhSdkx6VjJsVVYwQTQyQzJ2WEN2bU96RjBZQWpVTTlJUVpETk1GWUdsSFg4bjBCUEtxY0dfZkZULWZ2NnpRVG56eHJnb2o1LXV2b2x6dXdpYm9EM2tqRzZFTEJOek5HcFpSNA?oc=5",
+      "datetime": "2026-12-11T15:57:27.000Z",
+      "topics": [
+        {
+          "id": "inflacion",
+          "label": "Inflación",
+          "scenarioTag": "Inflación",
+          "glossaryTerms": [
+            "Rentabilidad histórica vs. futura"
+          ],
+          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n6",
+      "headline": "El dato de inflación de CABA alimenta expectativas de un IPC nacional menor de lo esperado en noviembre",
+      "summary": "El dato de inflación de CABA alimenta expectativas de un IPC nacional menor de lo esperado en noviembre",
+      "source": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZE8zVldTVno5WkdocjQ2NFpxbDRMVS12ajd5bHUxS3Nld3gwcF8ta2QzdUpOSW1zazVwMlcwSkowVjJ6dEt6Ul9RSDlVRjFLZkZPVHE4eUwwT3JpT3c0LWZXcS02TVRoekZPM01UMWg1WTFfMzMxaDhSQVJPSk94VGRYTW1wMlZnTXpoSHpKTTBhSllIVVdIcnlIS08wM2xJdF85SHdTVDl1S0hTUnBSNFBQbHpLemotcW1VYlM0aXhsNWZlVXZ0OW1xSjFiTTlEN3lKNnNZUmFrOFp4N3hzRk530gH8AUFVX3lxTE1raWJsU2R5NGhPZ2VyR1VJVUhIdGVkMndLY3EzeC1sTnZINkZjSW9ZM3BDcFdrNU9ORFFvTFk0WkowUUdCM3dJTWNiSjAxU21QZjJkbGYyTXdjMkxUZHpZMkh1Q0UyR09wb3NZbFp4dlRyODhYdGVLaHNYVVdaZzhTQ251dFhvMWdWSGZmZDhDZkZzNlA2b2d2SS15RkZMaUZFMTcwRHQxd3QyVjVPUl9BRjd1YkJjb3N2V0p3MER3Skd2ZURZUEh1d25rSFVGelJKeUJqNXFHaWNlQVFJTXpCNnItdnczTjUyM2FKTkdvVFFRYzcyRzhOM2MtTA?oc=5",
+      "datetime": "2026-12-11T15:57:00.000Z",
+      "topics": [
+        {
+          "id": "inflacion",
+          "label": "Inflación",
+          "scenarioTag": "Inflación",
+          "glossaryTerms": [
+            "Rentabilidad histórica vs. futura"
+          ],
+          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n96",
+      "headline": "Materias primas en Canadá: el petróleo cae con fuerza ante la esperanza de una desescalada del conflicto en Oriente Próximo",
+      "summary": "Materias primas en Canadá: el petróleo cae con fuerza ante la esperanza de una desescalada del conflicto en Oriente Próximo",
+      "source": "MarketScreener España",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQjFzdmQ4WFE5QmRLRDROYUlmWWg4LVpqV0hrbFE1V280QnFXOVRwMTlCR0tjeU9uN1ptWF8tc25PMm1LSHhGUGNUcUFSSVRIUDZIbGFOeXZNOVJBYTdPSk1yMTNDSlBES21yUXVpTm1kVWs5M1QzVXVzYngzdElPVGdSMjg1QUkwY1pIX0RpM0h4cm9QM1NQaWZNS00zMlIyVkxxdENWNVZEWW9fY1JIanMyYkdpWlhvalkybWRFSGpnNzMzSlEzY1FBUklGaF80Z2wtWkhDeXJFWmx4SkcweDBFSFdUazR1ZFE?oc=5",
+      "datetime": "2026-12-11T14:55:18.000Z",
+      "topics": [
+        {
+          "id": "materias-primas",
+          "label": "Materias primas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n15",
+      "headline": "Los fondos cotizados en bolsa presentan resultados mixtos, mientras que los futuros de renta variable suben antes de la apertura del mercado el viernes, debido a la caída de los precios del petróleo.",
+      "summary": "Los fondos cotizados en bolsa presentan resultados mixtos, mientras que los futuros de renta variable suben antes de la apertura del mercado el viernes, debido a la caída de los precios del petróleo.",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWllPbTZPbzhPWnFKejZNWnZ6NWROZ280czdrUHVZOGZmUXhWd21NQktHRHR3cExhYnAtTU9QRWZvcGRlNTB6MDlncTMwbUozR244eVczek1nTjZieERESjFjXzVtbXl1QnJEN0xVOXFEX2xwNUQyLXBYVnJaTko3SXI1ckd2dkQ3R1FvdFRzaGZwLVJFYl9vNVBEak8?oc=5",
+      "datetime": "2026-12-11T14:06:13.000Z",
+      "topics": [
+        {
+          "id": "renta-variable",
+          "label": "Renta variable",
+          "scenarioTag": "Renta variable",
+          "glossaryTerms": [
+            "Volatilidad",
+            "Diversificación"
+          ],
+          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
+        },
+        {
+          "id": "materias-primas",
+          "label": "Materias primas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n4",
+      "headline": "Más allá del IPC: La historia completa de la inflación de noviembre de 2026",
+      "summary": "Más allá del IPC: La historia completa de la inflación de noviembre de 2026",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd1NnYm9wai1XcklfYjZIQ2gzZ0RNUF90N1ZPdURRUnh6WHlXN0dfeVNpV0NGUFh4ZTl1QWx4Ul9uWFpyNjgwZXRIWDJ6LWs4OWkybEZmdm1abms5eEQ3WWFBT05LZ1BNUkZHaE5iUUpwS0d6S1hCeFpKVDd4a0FIek1mS0pjVDljcldEcGlFVVBWUDNKLS1OM1FLVGJNZEJ3a0ZRaWxEUlZKZlJIakJHeXRtbXhTX0JCSm5pXw?oc=5",
+      "datetime": "2026-12-11T11:14:07.000Z",
+      "topics": [
+        {
+          "id": "inflacion",
+          "label": "Inflación",
+          "scenarioTag": "Inflación",
+          "glossaryTerms": [
+            "Rentabilidad histórica vs. futura"
+          ],
+          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n95",
+      "headline": "Materias Primas: Las perspectivas de suministro pesan sobre los precios del petróleo",
+      "summary": "Materias Primas: Las perspectivas de suministro pesan sobre los precios del petróleo",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORWJmeXM2R2RyUUFNdmpoSzV6RzdtT3BuajU3VHZ2X2FfRC1SUklrV3BSOWhVNDRkZF9kRG9mNWdSSmphQzhUVmNtY2RiUlM0MmxiT0lCLTdOejN0TldEb3RNTVhSbGsxNlV0WTEwVmMzR0xXU1hCa3YwTGdtb0xCUzR6LXgzaW1EMTZwVGNTSjhpTldXanNJRFhWMXVQMFlPamdMb2dyTTlrclBmNzRsUTlpX2lmYVFNZ3pfVzdHSVc0YWE1RDBSZQ?oc=5",
+      "datetime": "2026-12-11T10:58:43.000Z",
+      "topics": [
+        {
+          "id": "materias-primas",
+          "label": "Materias primas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n82",
+      "headline": "El bitcoin no encuentra fondo y pierde los 47.000 dólares por el miedo a la IA",
+      "summary": "El bitcoin no encuentra fondo y pierde los 47.000 dólares por el miedo a la IA",
+      "source": "MarketScreener España",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY1Vaa2dRVGFYcmV1NXRob1hMT0xCdDN4NkI2QTVzZFB1VlI5S2huOGZpU3dUTXRhc2YyblRlR0trdnVuV2pNbVlRalNMMWJSOVNOdnZQVGFjX05KVUpmWk4wYi1RLVRWcS1YeEdQeTJFZVJPVXAxdjJ6SzBfMWZnUl9NWTNMekl4VmtUUDFqVDR5WllveDB2MUNpdjZMSFhMSkRQSVlXYkcybEdOamVHZm00Snp4Z2szNTVLdnE3bVMyeTBDSFQyU0pTMlVtY2c?oc=5",
+      "datetime": "2026-12-11T10:34:21.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n54",
+      "headline": "El bitcoin no encuentra fondo y pierde los 47.000 dólares por el miedo a la IA",
+      "summary": "El bitcoin no encuentra fondo y pierde los 47.000 dólares por el miedo a la IA",
+      "source": "Bolsamania",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTXVoTjRhNkk5MzdQTk1QUVR5UzMyRWlYME1FT3lEMGYxTjNvZkw0SHNiblRvMUFEa0d6WlVDTnhUampVQ29TbGRpZEpRYU1UWkFySFNralNOLVJ3LVNHc1RsUVFFR3pwUzVPVEI0amZyYVA3MzduSUNZTzVMQS03ZWVwQ2pNd2hYdG5hdU5sUTVHNUxtdUNtcEVHZmZfamlpYzU0b2wxSktMQ2cyQXBLTW13b2ZzWEdNMW96QTFR0gHDAUFVX3lxTE44bnpoTmZ5RVZ0NHRjN3kyZ19PZ3NScHREanc1aFBIa0tVdWRoWm1pdER2dElmdzJFWnZ5T1ZjNXlwNFV1aGdiM1FuZ0hQZlpYN3pOa1FCdWtzczFKNllLaDItY2JEcnRiNXZkOEdGMU9lZE9PMDNEZzQtRzdwVzRzQzc2blNMamZ4SzVrYkdTWmotTlJBZUwwZzhtdzJQdUVHZGYydGpMaWdDeFZFYW56NGRVaGJScE9XRzl2NjBaaWJHbw?oc=5",
+      "datetime": "2026-12-11T10:33:55.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n28",
+      "headline": "El precio del Bitcoin hoy, 11 de diciembre: el Bitcoin se recupera y asciende de los 47.000 dólares",
+      "summary": "El precio del Bitcoin hoy, 11 de diciembre: el Bitcoin se recupera y asciende de los 47.000 dólares",
+      "source": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYkpqNFlhQVNMZE9fSzIxUVI2OVBkM3Q0UkJ5amFTUnBUeEFkNFozTHZhMUlOVXYyTU9LRXdsRjM2VEdhOG5Id3Q4cmppOE9iT3dCRnRFclpsWmEtN0dmdVBZUFJNWGR5M1NSc1JOQmNTb1BEanBTWTRwdGEzNlN6YmV6bW9QRER6YXFKRTM1Zl9kaEtpbkQzdmh6b2RHOHZpWkdhOGcxUHlsTVBDNENjdXdCSkQ0dDNPZ0UyTEZNR0lXN3I0bmRfT3JtTdIBywFBVV95cUxPV0tOTFFoc2JDamowazRQelplUW05X0ZWWkxjZkRRZFhYU1ltekVOMXJVS3NFcUZrTU9FcUdLY05RRklPcnpnS0tiU0ctLXZuSXdobUViRE44NGN2bFBQbk0zNDZGaUdSR3Q0cDdacUxrZnhQS0xxeEMtNF90aElUV3hZalJlSl9UWkdjd1hIckIxUjEtblZIN181YUR1WmNkNE8wVUZKeVM1U19fOERLZGpIZU5kSXh5LTlCZjVDZzNYYzc1NkNoOTdCbw?oc=5",
+      "datetime": "2026-12-11T10:22:47.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
+        }
+      ],
+      "isNewScenarioCandidate": true
     }
   ]
 }
