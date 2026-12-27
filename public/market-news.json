@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:23:30.164Z",
+  "generatedAt": "2026-12-27T21:43:00.306Z",
   "status": "ok",
   "feedFailures": [],
   "coveredScenarioTags": [
@@ -11,120 +11,12 @@
   ],
   "articles": [
     {
-      "id": "n25",
-      "headline": "QNT queda rezagado frente a BTC y se sostiene sobre la media de 200 días",
-      "summary": "QNT queda rezagado frente a BTC y se sostiene sobre la media de 200 días",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdF8xZWlnbHB3LWlyenBTWm5SQTBZaVVPSXBZaV92UVFmNE9JMkVpS0hrR1ZuNmZabUtIUGw4SFNHdjlUTzVnZnBoSjlGZUdiVk4tWmNBMkRSQ1dNOUVablVqN2w3SGhtOGgwdm4zaE9WVG92ZVFmMHhkZFRxLUtiMUhYcDBNYjQ4STc3WkZqSlhYRTVlTVpYN19pTDA2QzlBaU9wTFJNcm1faTZhZU9vV3N3?oc=5",
-      "datetime": "2026-12-27T11:36:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n35",
-      "headline": "ONDO pierde 29,7% en siete días y queda muy por detrás de bitcoin",
-      "summary": "ONDO pierde 29,7% en siete días y queda muy por detrás de bitcoin",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYW4wTlBvcWtnc2o3MS14Wm9Sc01FemN3X3JNa0lQVHE3amhMb1pZa2lzTXVqTmpzcHFueHhhb2c5amJtZG44TDdBVVlhUGJXQjdDUzhKaWwtYmE1cFF3OGZXX2NvYlZ5dzdoSFRWMUZZSVdnTHA3MHNkcUxYUVdsemdIRWs3MEpMeHdyTVJ3MFQ1YU1HWmpld1Nqc3hndjJKdVRXUEtR?oc=5",
-      "datetime": "2026-12-27T11:33:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n8",
-      "headline": "Paso a paso para invertir en criptomonedas y cuál es su valor este domingo 27 de diciembre",
-      "summary": "Paso a paso para invertir en criptomonedas y cuál es su valor este domingo 27 de diciembre",
-      "source": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkNPQWx6aUVRZjhTQmRrcklLb3pnUm1VRmJKMWlLVTF6Y0VaT2psb2xTTDZYMW1Cc2IzU1JIMFFYa2I2LU1pRFRUaWtsR2lrTGZMQkhoZEpqUVBuRGdSTTRVWW5sZWtJMmVlRDdVR2J4cVhiemZQWFpKLWZrV0NfZ2xCLVJKRFhnTEN6NXJndFcwelE0d2w4WFJfNUowY0JfZGpsbHFxaFBNVUd6UUdmbkgzeUlOVzVkT0s0aGFrTU9Vd19IdC1yZlZqYl_SAecBQVVfeXFMTWhodHhwSFU3cTJ2eExHRmxMczczVy1sQ1lDdTF1MVlXcTI0cW9qNVFIUzFpVXNUd2ZNaGFSLW8tZGhRajNlZ2FPOGx3TXRSYjQ0UENUcEUzajN0ajFuMU52UC1kNU92c001dXVLZUxZVnhWbXRFN2h5NU5FRmlNT1lUckxWdTl1SWh3d1gxRy1TQnIzbkJWTmVjbWhtQkxVSFhURHNJVFk1NjY4cU51QmV4SU1UOU1MWFpBajkxV3N4S1puSXBSWE4wRTRFTVZXcG9jOC11dzBwWWpjNWlZM0MtbnNUZnVZ?oc=5",
-      "datetime": "2026-12-27T11:31:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n56",
-      "headline": "ARB cede ante BTC en siete días mientras crece el interés abierto medido en ARB",
-      "summary": "ARB cede ante BTC en siete días mientras crece el interés abierto medido en ARB",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVm1rVExURExoSVYySWNxejltamxlT3FEeGNvWS1lbldSRHlwSXpWbzNsZHNMTzJMWXp4N0lsb2x3blVhTk1PV2R2SG5kY0xQWnRZc2lnaFB4d0JHdXQ4U2FFWjZmeUZZVmJIQVRkOFNpSl9LakhjQ2thaXZjc0lPYk5MRGwtdEVCSlBFbkotcmZqaUowOHVBdmlfb0NqYUlTZDIzcFk2dmlZSFFRUlR3dXp0V1dIM3ktUmtZ?oc=5",
-      "datetime": "2026-12-27T11:30:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n17",
-      "headline": "WLD cae 2,6% mientras el interés abierto medido en WLD crece 16,4%",
-      "summary": "WLD cae 2,6% mientras el interés abierto medido en WLD crece 16,4%",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaGZvNXc3VkVUd2RXcTMxQ1lYbUh0NUpfZ2w4S0djaERNYXpDaVBSMlJ2V1A1OWwwN2h5VWRTNldUb3hta1RyQnU3SWI2azBTOEd0bWtrYUlGWkszMlRZbE9kbDRZejQtUE9sdFl0Yll0VndKR0dCV1Z3TlRHUXdpYmM3MXQ0VWdVQ0ZMQVFGeHozakdqdjRxTUcwN3l0Wmt0alhNRA?oc=5",
-      "datetime": "2026-12-27T11:28:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n55",
-      "headline": "PUMP supera a BTC en el mes, pero las comisiones del protocolo caen",
-      "summary": "PUMP supera a BTC en el mes, pero las comisiones del protocolo caen",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNekpub3RMUnBYc240SllickkyeUNvUmRNUWZzS2tiZkdTSVBpWjFqT2hoeHh3YnNnOTktdllTLUIydUxoTERGWDdCRTdQTkFJWEZVekNtWUFqZlJQMmtPRUp2LWdYYXc1TG5WZzI5OVhjVnlaekVPYzA3dW0yZWM2eFExMzdYbVdXVFpSaU1iVDRjZVpnd0d0bnJxS0o1NXVpRWNFbEU3S2d3Zw?oc=5",
-      "datetime": "2026-12-27T11:24:00.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n13",
-      "headline": "Minería de bitcoin en 2026: supervivencia, innovación y transformación",
-      "summary": "Minería de bitcoin en 2026: supervivencia, innovación y transformación",
+      "id": "n38",
+      "headline": "Ejecutivo de Coinbase descifra PDF del libro blanco de Bitcoin: sin nombre",
+      "summary": "Ejecutivo de Coinbase descifra PDF del libro blanco de Bitcoin: sin nombre",
       "source": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVNJS0I2UkVWa0JCMTVtY3llUmpmd3Q2STAyQ1hSMUY5R3VXZHBvd3JFdnpxMk5KekJ1NnN0YUFEU2xTZFVDR3pQeEpYcjRtLU02Mm9EeVNoeWlqMWVWaGswMHJ1ZTREcmJNTnhUdXpkQTlFLWswRGJiVkNzNF9NQzBvVEtIQk1hbkktT2p2MXktVGM5dlk2SHdRQUVpSUgxSkVscW8yTQ?oc=5",
-      "datetime": "2026-12-27T11:23:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjFidEVONVdpeThORmVWN1BYcVRub3UzSGR3UzgtUTdlRHJfR3U5OFN2QVYwZEZSS21HMVMyV3BvLTdaUThUeGotZnJrcGtXRUFXdURCZGc0WlZITFNlOFQtQkJsVTFJYklFY3FvSFpOU3J5TmtCcW1xeDFKN2lxdnpoTDhTcUpieXdvbXNLcGRPcWFvQzM0MERYSkxNSVhYMzBNV0FLSUladWlyWjA1ZS1yWlU?oc=5",
+      "datetime": "2026-12-27T21:23:54.000Z",
       "topics": [
         {
           "id": "criptomonedas",
@@ -137,12 +29,12 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n61",
-      "headline": "ALGO sube 2,8% mientras cae 14,8% el interés abierto medido en ALGO",
-      "summary": "ALGO sube 2,8% mientras cae 14,8% el interés abierto medido en ALGO",
+      "id": "n37",
+      "headline": "ETF de Bitcoin rebotan USD $281,7 millones en Nochebuena, pero 2026 apunta a cerrar en rojo",
+      "summary": "ETF de Bitcoin rebotan USD $281,7 millones en Nochebuena, pero 2026 apunta a cerrar en rojo",
       "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0Z1UHMwSVBieWFBc1A4Zm40WkRQdWgwU2tPWjVLRFF5ZG1WdjJaV3pIdGhPTy1HWVZKRlU2Y3hmNVRIeEZlZUhHWFAxcjNWdWl4QXV1RFBKdlVGd2podHlPQ3hDU1ZIMEUtdDc2YUlMVS0wLXZ2Qy1EdkdOcGRYajBWeXJsSHpTajhYUC1TckpvcU5WOWt6bjlpUkdTUS1CQkpDNlpB?oc=5",
-      "datetime": "2026-12-27T11:22:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2Rrc2lBVmJKQnZKTEIzQ0IwTHFTdGt1bmVJY1hYWHFDUW9WOXptV1FvVWdsUC12QWktOUxYTlFpaGVkRkRQUHpOVGM3WUczQ1A3QWozd3BKT2dkMHB3NzMxTjRhZ3hOOU9rQXdWNnBwQ2R5TDFrZEoxOHdXS2NxdUZYZ1UwTGlQRHc0ajVLT2dCRXdCRnA1UDU0UFBiaVN1dDFhbC03aEZZTzVfd0JYeWF3cFU3T19WSTJCZDNqY3hjUng1Undj?oc=5",
+      "datetime": "2026-12-27T21:13:40.000Z",
       "topics": [
         {
           "id": "criptomonedas",
@@ -150,6 +42,188 @@
           "scenarioTag": null,
           "glossaryTerms": [],
           "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n12",
+      "headline": "5 eventos que podrían mover a Bitcoin, el oro y las acciones en la última semana de 2026",
+      "summary": "5 eventos que podrían mover a Bitcoin, el oro y las acciones en la última semana de 2026",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpQzhNRHdjTFR1VXhaQm4tN1JLb0o5MGpBdXN2eEFManRNMnhkS3diUXhkWkl1NnFYM2VSb3ZEZkFWUXNSaDFxRmFxQ3hUQnJzVzRJRzZvNFlEbU5yTlNsNEJvWFBna3NOUWRtVWNaNzh2U0lfV1M3LWh1ZmM?oc=5",
+      "datetime": "2026-12-27T21:00:00.000Z",
+      "topics": [
+        {
+          "id": "renta-variable",
+          "label": "Renta variable",
+          "scenarioTag": "Renta variable",
+          "glossaryTerms": [
+            "Volatilidad",
+            "Diversificación"
+          ],
+          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
+        },
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n15",
+      "headline": "Polkadot queda 16,7 puntos detrás de BTC en una semana de presión persistente",
+      "summary": "Polkadot queda 16,7 puntos detrás de BTC en una semana de presión persistente",
+      "source": "DiarioBitcoin",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWFkSXctNV9aTlpuSzhTNVlwSjNXeHk1NFlma2pyZEwzNW41WVBFQXJEWkxEUlRCdlAxc29pWWVCWEk3UGpuTVhWTC1KbUZxT3A5NFRsX1dlXzhJWVQ4T2xpUVVIQWxOelFwUnlaY0EtUXJXOE9mN1hPY2RjRmlUb1hsU0ZtR183ZUN6U0d1eXBOR0tvNjI5NHJQYllkLUVXdmxuczhaLW9NM09wRXR6MDdhR3NEU1k?oc=5",
+      "datetime": "2026-12-27T20:48:45.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n31",
+      "headline": "Bybit congeló 604K USDC vinculados al exploit de Coinbase",
+      "summary": "Bybit congeló 604K USDC vinculados al exploit de Coinbase",
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlkwZGhtTDR6QXF5SGlZMGlhS09sQmdVbnFIMXh5b1pJRG1oaU9BY3pqM0gycUJpdFJmdjZTbGd0OFkzcENqMlpEQjFLV1A1aThaaVdlRGNzUWE5MmxveWZnb3ItYmNEYVZtdUVvSVJVS25NZGlkTEFsWS1iRzA1X0owYTJVMHpFNGdZNVVKUnM3VHVKVkhuUDZ2T0d4THRHUW9NUGNxRUs?oc=5",
+      "datetime": "2026-12-27T20:44:55.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n10",
+      "headline": "Crónica 2026: ideas cripto que cautivaron a inversores y mercados",
+      "summary": "Crónica 2026: ideas cripto que cautivaron a inversores y mercados",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONElJaVJyY2FEaXZrS0JOMUhyaWdESnhTcmQ4RWVHNkF2cXhtTEJIUjVNUWRfQVYyZjFfUU9Gb2VHRGFDMDFnTWluZm85bWg4LUlnY0puVEh0VkhKakUzamZ2bG11eUR0UlhFZmJzSFQyN01Wck1PMW9vM2poSGxIdWlmV3lvOE41bXpjQXRYeTYzc1c3Mm92YUxaeENZSnpMc3JSMg?oc=5",
+      "datetime": "2026-12-27T20:15:58.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n26",
+      "headline": "Cómo hablar con periodistas: State of Crypto",
+      "summary": "Cómo hablar con periodistas: State of Crypto",
+      "source": "Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aaUlzem9qbDVYbzBDV3lTVGwwSGotbzk3WndpXzlaRlRXTU9HbkRwMGJ1dHlPOS0wcEFsTjhpUS1UekdMYkdDcGx1V204dDgtRFlvVjNSVGZQZw?oc=5",
+      "datetime": "2026-12-27T20:07:41.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n16",
+      "headline": "Zcash en 2026: crisis de privacidad, repunte del ZEC y acogida de Wall Street",
+      "summary": "Zcash en 2026: crisis de privacidad, repunte del ZEC y acogida de Wall Street",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLU5MVXNLVzM2X180bnp4bzZLMXNvOVFfM1ZOZVlUYlRrNzc4cVJCam0xWXdXeENQVm0xR0FrZ2xNeHZnUk1XVWpab3l6elRuVXlUWUJDQlhORHpCMEZnVEF0bDdHd0hrbEl0cnlDNk9hWFdsbm9ydnVwZjMyVF80VW5RTmdMb1ZLby10VDZhR2tlc3RWbFRVc3lGMnZ4b3lOaUo5c2dTeERGbGhacEJ6dmhEbw?oc=5",
+      "datetime": "2026-12-27T19:54:31.000Z",
+      "topics": [
+        {
+          "id": "renta-variable",
+          "label": "Renta variable",
+          "scenarioTag": "Renta variable",
+          "glossaryTerms": [
+            "Volatilidad",
+            "Diversificación"
+          ],
+          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
+        },
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n23",
+      "headline": "El repunte del bitcoin se desvanece con inflación en EE. UU. al 3,4 %; Robinhood apunta a defensa cuántica en 2027",
+      "summary": "El repunte del bitcoin se desvanece con inflación en EE. UU. al 3,4 %; Robinhood apunta a defensa cuántica en 2027",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSUswU19VNU14Yk5tY3FKT3hGdlRKNF90VnV2R2JLWW1BaEV3M25jRXZ0LVRUcG5RU3lNMC1tMWQ1Q3E0amVhTFlYNS1yRmhQcS1GTTNPeGt4ZnBCOERxSVFmS25MblBSMjNoUVVEV1FTTVU1NHphc3JrdVdfdUUxaHdKVXhHczVmUTFZSHM3RnhMSWk5blBYVlJVUkMyNnVrOTVmUG9SMHc2Q2JEeFozc0JrRmdOMWN5czBnVWlyYWNDcmw0dm5ZZ0lHWHBnV3JndlAzaVh4aVVDUXBZSjd3?oc=5",
+      "datetime": "2026-12-27T18:52:22.000Z",
+      "topics": [
+        {
+          "id": "inflacion",
+          "label": "Inflación",
+          "scenarioTag": "Inflación",
+          "glossaryTerms": [
+            "Rentabilidad histórica vs. futura"
+          ],
+          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
+        },
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n33",
+      "headline": "Bitcoin a 80.000 dólares en 2027: la previsión de quien falló con 150.000",
+      "summary": "Bitcoin a 80.000 dólares en 2027: la previsión de quien falló con 150.000",
+      "source": "Benzinga España",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkZuZHZ4WkY3WVlzNlVSREtOTGwtQWhKSktzNjZZVjFOYWp6XzAzclJNaE9RSEFyTlBXcmY5RkR0c3dFWUttVTVCYzV3b0E2ZG9ROHFKd2k4Z3BRVDI5Mkdyb284S3JYZDROUWd5MTRGOHlCWEt0aXh4bXhDNlg4dUM4eTJaOTM0TldTR3JTSHlMZ0dyX3c?oc=5",
+      "datetime": "2026-12-27T14:00:06.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
       "isNewScenarioCandidate": true
@@ -184,7 +258,7 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n54",
+      "id": "n56",
       "headline": "Gigante de Wall Street definió sus dos criptomoneda favoritas para 2027",
       "summary": "Gigante de Wall Street definió sus dos criptomoneda favoritas para 2027",
       "source": "iProUP",
@@ -212,33 +286,6 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n76",
-      "headline": "1 FCR a BTC - de Federal Crypto Reserve a Bitcoin Tipo de cambio en vivo",
-      "summary": "1 FCR a BTC - de Federal Crypto Reserve a Bitcoin Tipo de cambio en vivo",
-      "source": "Bleap",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wQkZzYnc4MlRoT21HSlJkdk0zcFRTSDI5Q0VyWTI0U19RLVVmQlhUZEdTQjVKWUIxa0dBMS05N2o2TkFneFBINExlVzBIQ1RnUzZnM2hTQ2RLRFpnZTRERTN6bVk4cFRJV2s4R0ZKRDFQckU?oc=5",
-      "datetime": "2026-12-27T05:22:57.000Z",
-      "topics": [
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
-        },
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
       "id": "n1",
       "headline": "La subida del IPC reduce al máximo la subida del salario medio",
       "summary": "La subida del IPC reduce al máximo la subida del salario medio",
@@ -259,9 +306,9 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n27",
-      "headline": "Bitcoin se mantiene cerca de los 49.000 dólares por preocupaciones de liquidez",
-      "summary": "Bitcoin se mantiene cerca de los 49.000 dólares por preocupaciones de liquidez",
+      "id": "n50",
+      "headline": "Bitcoin sube cerca de los 50.000 dólares, pero la confianza sigue siendo débil",
+      "summary": "Bitcoin sube cerca de los 50.000 dólares, pero la confianza sigue siendo débil",
       "source": "Investing.com España",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaTlZUS12ME9LTjBsOWozdjRFQUZvamc0NUNxcmJvQ3dlbGp2VzZoSDlEcGttUDlfV2dKRE5ST21SZnA5M0FYTGZ2NFFwRUlZSXVvN2JSLXdSejdMN21UeEt5NmJ0b3hINHVldmY3MWx4N3NrQXhOejRNSmxXNGpJeEhwUXNvN2xsVzhPTXFuT1Z3WVpZZUs4VmRZa3AtdmpaUXE0TzhPWUd5SU9nQ1BIZVduakJTLV9iSjB2VHhDd0MtQ3NDRTZxaXlWMndaM2pr?oc=5",
       "datetime": "2026-12-27T03:42:00.000Z",
@@ -286,7 +333,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n79",
+      "id": "n80",
       "headline": "Calma en el mercado informal de divisas en Cuba: el dólar cierra en 968 pesos y el euro en 1.010",
       "summary": "Calma en el mercado informal de divisas en Cuba: el dólar cierra en 968 pesos y el euro en 1.010",
       "source": "CiberCuba",
@@ -306,7 +353,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n22",
+      "id": "n60",
       "headline": "ChatGPT arma un portafolio cripto de 1,000 dólares para 2027",
       "summary": "ChatGPT arma un portafolio cripto de 1,000 dólares para 2027",
       "source": "BitFinanzas",
@@ -333,32 +380,31 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n68",
-      "headline": "En 2026: Strategy vendió, Bitcoin cayó, Binance fue hackeado y Wall Street apostó por tokenización",
-      "summary": "En 2026: Strategy vendió, Bitcoin cayó, Binance fue hackeado y Wall Street apostó por tokenización",
-      "source": "DiarioBitcoin",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOHVEOWtrLUVGV25jSURIcjBoZWE5QWVCbHlSeG5nNU1UcU1YNE92TWhKemtPTldHV1dJSjZ5UDg1WHc1TEFtME1lNkVPZU82U09aaDR6TUtuYnVTdk5rRlE2MW1YTzkweTJCVGNLN3N4NnZiVy0tMm8yZU5JN0hpNHY3SGk1OWF3aDBYMmJMQWpEM2hhYk5DY29OQURCQnpvcHZfMndsZjI3aHFmMi1qUFNScEZ5S3NuN0dJQkpqaWwyS3VxVUVpLXJHNlFudlBEN2xYQm04SQ?oc=5",
-      "datetime": "2026-12-26T12:33:22.000Z",
+      "id": "n4",
+      "headline": "ETF cripto: Bitcoin y Ethereum pierden 9.270 millones de dólares mientras XRP y Solana resisten",
+      "summary": "ETF cripto: Bitcoin y Ethereum pierden 9.270 millones de dólares mientras XRP y Solana resisten",
+      "source": "Cointribune",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHZrSDhjaWNFVHZrNW54M18yNXdXcDEyZno2cnVBM25BeHM0N2JfME1vZkN2cy02X0FEd2xYU2Q3NGpLOHJINkJ4U2MzYWJ3eWxNZHN2NUZ6cHZxQ21OejBxNTV5WHV1ZGtOWXcxRXMyYmJuWU5ZVlJaTjBBT0twUXBpSWI5b1FMaU1BM2N0bmhhUzUzc1lmNk80WEcxamFkR3V3WjFmal9IMUktYWJUNHRicV8tU3lpVGZKUW1yOVd3eGta?oc=5",
+      "datetime": "2026-12-26T08:00:00.000Z",
       "topics": [
-        {
-          "id": "renta-variable",
-          "label": "Renta variable",
-          "scenarioTag": "Renta variable",
-          "glossaryTerms": [
-            "Volatilidad",
-            "Diversificación"
-          ],
-          "note": "Los movimientos bruscos en los mercados de acciones son episodios de volatilidad: recuerda que la diversificación reduce el riesgo específico de un activo, pero no el riesgo de mercado en general."
-        },
         {
           "id": "criptomonedas",
           "label": "Criptomonedas",
           "scenarioTag": null,
           "glossaryTerms": [],
           "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
-      "isNewScenarioCandidate": false
+      "isNewScenarioCandidate": true
     },
     {
       "id": "n3",
@@ -418,26 +464,6 @@
         }
       ],
       "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n80",
-      "headline": "Sin sobresaltos: así cierran el dólar y el euro en Cuba",
-      "summary": "Sin sobresaltos: así cierran el dólar y el euro en Cuba",
-      "source": "CiberCuba",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2NmWTdGSEVrLTN6V0VWaHlhcmdMZDJOVVhRV21zVHZRVXplTi1xUWFtSjM2REVoZ1dWVU9XWHFhUFVtdTBRSTFmZDVqSTZ3UG9mRTNBUlQzZ2lVMWtOTjE4NHBrMFNRaUxLZVlpZkNWX1JLbzZrREdnZDBaOV83WFNhMVowSTBXcGpNY2wyTEt1Rmp3dFloUGEwX2ZXeUNYT3JCSk1HeTdaTHlPZmlHQWNRRdIBswFBVV95cUxQV2NmWTdGSEVrLTN6V0VWaHlhcmdMZDJOVVhRV21zVHZRVXplTi1xUWFtSjM2REVoZ1dWVU9XWHFhUFVtdTBRSTFmZDVqSTZ3UG9mRTNBUlQzZ2lVMWtOTjE4NHBrMFNRaUxLZVlpZkNWX1JLbzZrREdnZDBaOV83WFNhMVowSTBXcGpNY2wyTEt1Rmp3dFloUGEwX2ZXeUNYT3JCSk1HeTdaTHlPZmlHQWNRRQ?oc=5",
-      "datetime": "2026-12-26T00:21:22.000Z",
-      "topics": [
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        }
-      ],
-      "isNewScenarioCandidate": true
     }
   ]
 }
