@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:44:00.364Z",
+  "generatedAt": "2027-01-01T14:13:13.509Z",
   "status": "ok",
   "feedFailures": [],
   "coveredScenarioTags": [
@@ -11,12 +11,151 @@
   ],
   "articles": [
     {
-      "id": "n49",
+      "id": "n72",
+      "headline": "PYTH cae 4,2% y pone a prueba un soporte reciente mientras sube su exposición abierta",
+      "summary": "PYTH cae 4,2% y pone a prueba un soporte reciente mientras sube su exposición abierta",
+      "source": "DiarioBitcoin",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTVWd2g1WXNueWdCQ3RZOVNGb1hXUjVKb1lQaUhRSmt6Q1FOdWc3Q3JScldWQ244MUlBM3I0Y1RCRGlXYmttaWlfdk1WSHVBcTdrVzlXM3JhNV9kYzdJY1JSd3Q0d3pkcGdpMFc1azhFc0t4REVpd1BtdXR2Y0NHS3EtWlJWR3ZNMkl6a1ZsQmkyZXhLUFZtUG52Q28zYm9qLXlJNURPd21zdHEtZVAxUTRnSVRCNHJ4NzNFTVlIejI?oc=5",
+      "datetime": "2027-01-01T13:41:15.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n89",
+      "headline": "Criptomonedas hoy: cotización de las principales divisas digitales al 1 de enero",
+      "summary": "Criptomonedas hoy: cotización de las principales divisas digitales al 1 de enero",
+      "source": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVTFaZ3JGWTl4cC1qM2o3R3IxY2FxajhnbDFqTHkzWlcyWTN4YlNIZ3Q5WFpkOTZKQ1RTUUtTWlE1SHM1NVhpdFdDTGo3NDVFci01eG1aZlpTcFVST1B2blk2elh0eng3Z1BjbmxxUW1JUDBVRVp6eFBraGdOUW90Q1IxcF9RZDBDS3IyVWdDcFlVZnU3eko1Y2hkZnZBWlVCNU9sQ2VMcWtJZEtpcTlWbjZRaVFRc0NjbVgteTJEeHhYWHdsZHZiN3pQOUc?oc=5",
+      "datetime": "2027-01-01T13:00:00.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n116",
+      "headline": "Trump aumenta los aranceles a los autos canadienses y profundiza la guerra comercial",
+      "summary": "Trump aumenta los aranceles a los autos canadienses y profundiza la guerra comercial",
+      "source": "Diario Panorama",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNm5WWndQUllYeTluWFdGaUQyNzdCQzY0dXNadUJTdDhNQjRfZzItSl81OG9yeFJNUU9HQk12Ykp2cnNZNnViVkU1SURCcHZyQVRoN3pWWnVvUS1qV21jM0RfZTVickExX3dFRGZSemRkYWtiLXN3TVM2Ry15eHNQWk1GUkFXeFpDZjZrNHVXRUN4YlRZVHd4cDNqSHRzeTUySFA1VzBoRldyUXlMXzRNdkpSVXg3Zw?oc=5",
+      "datetime": "2027-01-01T12:51:18.000Z",
+      "topics": [
+        {
+          "id": "geopolitica",
+          "label": "Volatilidad geopolítica",
+          "scenarioTag": "Volatilidad",
+          "glossaryTerms": [
+            "Volatilidad"
+          ],
+          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
+        },
+        {
+          "id": "comercio-aranceles",
+          "label": "Comercio internacional y aranceles",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Diversificación"
+          ],
+          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n17",
+      "headline": "Datos clave: Avanza una actualización de Bitcoin sin fecha de activación; Corallo revisa Waystone y se publican 3 BIP",
+      "summary": "Datos clave: Avanza una actualización de Bitcoin sin fecha de activación; Corallo revisa Waystone y se publican 3 BIP",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyTnpTUlVqbHVORVZ4bWR5T0dZUGNlS3lneDFUU2pFdFh3OGpQbWVPT0NKZ3FfVGliX19Kc1V0RHZ5WTlMSWRtT0NjQVZPRS1ITy1NdkI5dTJLdUNrMmV2S3p4Qm53MG1VdzZsbg?oc=5",
+      "datetime": "2027-01-01T12:00:00.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n18",
+      "headline": "ITER tuvo que recurrir a la venta de criptomonedas para evitar cerrar en pérdidas",
+      "summary": "ITER tuvo que recurrir a la venta de criptomonedas para evitar cerrar en pérdidas",
+      "source": "Canarias en Pleno",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03aEhGc3M1YjUzbVpwNUx2NkJQUTlVcHlraDZKMkZHTV9yYzF1Y0JYU3E5SHNUeVI5Rzl0R2JGUlMybThjVFFoQ2wyb25TMnlUX0todDgzQUJmNGJFMk9rSVVCdDM3Zk9iWEV2ZWVJT1J3R3g2?oc=5",
+      "datetime": "2027-01-01T12:00:00.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n22",
+      "headline": "Bitcoin y Ethereum en enero de 2027: 4 fechas clave a seguir",
+      "summary": "Bitcoin y Ethereum en enero de 2027: 4 fechas clave a seguir",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLNGd3cHFJT292SVRxYTlkd0VSRmN6VnpDOUo5M3N3Qm9mV2RDVFZwSzNBdFhWM0NhV0F1aVBZdThocFpFZVlaSU5WQnRlU1V4NUV0cjV4MkNmdW5wNzVycFpXcUlWaUppTzdzblhR?oc=5",
+      "datetime": "2027-01-01T11:50:24.000Z",
+      "topics": [
+        {
+          "id": "criptomonedas",
+          "label": "Criptomonedas",
+          "scenarioTag": null,
+          "glossaryTerms": [],
+          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n111",
+      "headline": "Trump aumenta los aranceles a los automóviles canadienses del 25% al 35%",
+      "summary": "Trump aumenta los aranceles a los automóviles canadienses del 25% al 35%",
+      "source": "La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDVLSEU3MXVHOEExbWthZ0pRc1FOTGNpUWtuQVFDaEtDWGJibHo3NW5TVmVRa2FnQ0ltQ3VCcFRxNElnWWJHekVqM0FfdVB1ZUhmb2N3UFg1S3ZvcnRoSTNHOHNSNEFTOUdaLWJWTW5lWXBlR3hDTmh3bUpXY0l4LXlSTWplMXNudC1SXzlmNHM5VnBhMS1vS0g1bGlndXFoOHZiZllGVXFLZ3lZY2hSajAwTFnSAboBQVVfeXFMUG5fV2V2TXhkc1JFeV9zOVRIRnRIMTdLeGcwZVYxZzMyanc5ZFNqTXhWX3lrcmlGNC1yc01sS1V0d1Z6TUdLdXMxYnlkcjJBWUdfRUJ5d3RFMVJySHpVYWxtbnBERmFGNWtHRm45TFNENU9wMXpDZXAzOWx0NXpkTTVuNm1Jc1RqMFVXd0lnalhjbnZuU2tGUnVsVmJvcWFKdW1TM0hDNWNmVTFpZVBRbkZnRUlzMHN5R0tB?oc=5",
+      "datetime": "2027-01-01T10:24:39.000Z",
+      "topics": [
+        {
+          "id": "comercio-aranceles",
+          "label": "Comercio internacional y aranceles",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Diversificación"
+          ],
+          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
+        }
+      ],
+      "isNewScenarioCandidate": true
+    },
+    {
+      "id": "n29",
       "headline": "Bitcoin cayó 44% en 2026 mientras Wall Street cerró con ganancias moderadas",
       "summary": "Bitcoin cayó 44% en 2026 mientras Wall Street cerró con ganancias moderadas",
       "source": "DiarioBitcoin",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmI3MlNiZ2xZR25SdmxDX2Z4MnU5Y0ZWQ1NpaDdTTG82U05CZEFHNmR5TmFQSXk4ZHI5VVB0RlJabW94SmpSQS1NbkFXbFUteXRlZGZPYWN3WTdsVk42TU1LdnVQcGtJRldMVGx0QldLYVpha1JaZDFOUGtTUjJ6SlRKZVQxZ1F0NGVtTzdEOUlENUJVZWwwbjZSa05rLVlSZmVwaXBVcWFRT3RKTGhOUGcwNkFuSEpUNEU0?oc=5",
-      "datetime": "2027-01-01T04:17:07.000Z",
+      "datetime": "2027-01-01T09:55:44.000Z",
       "topics": [
         {
           "id": "renta-variable",
@@ -39,12 +178,70 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n113",
-      "headline": "Criptomonedas hoy: cotización de las principales divisas digitales al 1 de enero",
-      "summary": "Criptomonedas hoy: cotización de las principales divisas digitales al 1 de enero",
-      "source": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVTFaZ3JGWTl4cC1qM2o3R3IxY2FxajhnbDFqTHkzWlcyWTN4YlNIZ3Q5WFpkOTZKQ1RTUUtTWlE1SHM1NVhpdFdDTGo3NDVFci01eG1aZlpTcFVST1B2blk2elh0eng3Z1BjbmxxUW1JUDBVRVp6eFBraGdOUW90Q1IxcF9RZDBDS3IyVWdDcFlVZnU3eko1Y2hkZnZBWlVCNU9sQ2VMcWtJZEtpcTlWbjZRaVFRc0NjbVgteTJEeHhYWHdsZHZiN3pQOUc?oc=5",
-      "datetime": "2027-01-01T04:00:00.000Z",
+      "id": "n109",
+      "headline": "EE. UU. eleva al 35% los aranceles al automóvil canadiense e intensifica la guerra comercial",
+      "summary": "EE. UU. eleva al 35% los aranceles al automóvil canadiense e intensifica la guerra comercial",
+      "source": "MarketScreener España",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVRYbjJ4UEpvelFaMWdvbUc1dnVTRi1wbzRtVjhqaGxwS3U4MFkwTnNBX3R4bG02emVEY1VfX3FTaVYzMFJvUDdDWkdkQU9rQUNXRFktM1VaNG9YM09JVGZfNTliU0RqYVVMVVZOR0FlSWdjd1l5N2hWVmkwZUpFMDlQNEZPR09kaDNRM2FrUGsxUWR4RnAxb1lQNkxxUGw0QmFuM0RDZndSYmJVamNGNGFKRzVuQ0V2WE50M3hR?oc=5",
+      "datetime": "2027-01-01T09:48:15.000Z",
+      "topics": [
+        {
+          "id": "geopolitica",
+          "label": "Volatilidad geopolítica",
+          "scenarioTag": "Volatilidad",
+          "glossaryTerms": [
+            "Volatilidad"
+          ],
+          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
+        },
+        {
+          "id": "comercio-aranceles",
+          "label": "Comercio internacional y aranceles",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Diversificación"
+          ],
+          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n112",
+      "headline": "Trump sube al 35% los aranceles a los automóviles canadienses y reabre la guerra comercial que salpica a España",
+      "summary": "Trump sube al 35% los aranceles a los automóviles canadienses y reabre la guerra comercial que salpica a España",
+      "source": "MONCLOA.COM",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEppQ2YxYzlwQTZaSGxmRTZidHZpSHRLS21sRDJ6NV9fRnNGeWNEeDQ0RmJBMDBoQnlEQ0t5X1Y3QXdoT2pRZkdRMTVLbUZXSUhpck9GejNjVmh0cWxWVl9faHdCY2xNME4xUWNJUGRCRXNIbkl2azJBbDRZMnlMVUg4MHM?oc=5",
+      "datetime": "2027-01-01T09:30:10.000Z",
+      "topics": [
+        {
+          "id": "geopolitica",
+          "label": "Volatilidad geopolítica",
+          "scenarioTag": "Volatilidad",
+          "glossaryTerms": [
+            "Volatilidad"
+          ],
+          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
+        },
+        {
+          "id": "comercio-aranceles",
+          "label": "Comercio internacional y aranceles",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Diversificación"
+          ],
+          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
+        }
+      ],
+      "isNewScenarioCandidate": false
+    },
+    {
+      "id": "n19",
+      "headline": "Bitcoin se mantiene por debajo de los 50.000 dólares ante más subidas de tipos en 2027",
+      "summary": "Bitcoin se mantiene por debajo de los 50.000 dólares ante más subidas de tipos en 2027",
+      "source": "Investing.com España",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHZaVjhhd0NjMlhPdjktWWVwUDg4dWJaUGh3WjB3cWRiTEl2b1hWOW1JSkJiZWlVcmJNUnpRZ2ZjNVQwQlp6NmJCZjB3SEVtRjNvZVc1MTkySnNCR3RTMlZMWTZQRVRzbjBhOEJfZHVYZlRVcERsUTIydVBkTFhzYmsydlV0RVRGd2FtR2Fid2U4LVcxbHF1bjNxcmJ1dWdDY0JBalFSZ3VjcjJmVTY0d19UNGxzQ1lpMTJERzJjZlQzR01hdTN1SndlVUY0cW5VSDZVaFhYVHBBRzQ?oc=5",
+      "datetime": "2027-01-01T08:52:00.000Z",
       "topics": [
         {
           "id": "criptomonedas",
@@ -52,54 +249,74 @@
           "scenarioTag": null,
           "glossaryTerms": [],
           "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+        },
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n101",
-      "headline": "¿Será 2027 el año más decisivo de la historia de las criptomonedas?",
-      "summary": "¿Será 2027 el año más decisivo de la historia de las criptomonedas?",
-      "source": "WEEX",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDN1UEt4dHdKOUl3LTBGWmhSTnd6c3NrajR5Y1pCRERZeUtHbUd0Q253Z08zX3ZlMnhzYTFNY0NzZVdWNTBfRHoyakZuQWxINXdQNGpIWHRIZ28yMkRtcm0tS2toUE1NU3VnWTNUcG9uZnpaNlZKYWs5QjU1UFpCdlZ4dldtT0liS0duaWxBdmRPNkc1M0JlakFFVjV3WE5CdlN4TWJMUGtCSkhVbE9jejNpNjRqbGdY?oc=5",
-      "datetime": "2027-01-01T03:28:35.000Z",
+      "id": "n93",
+      "headline": "De qué va a depender que suba o baje el precio de la gasolina en 2027: “Puede que haya exceso de oferta de petróleo, pero que no haya tanta oferta de combustibles”",
+      "summary": "De qué va a depender que suba o baje el precio de la gasolina en 2027: “Puede que haya exceso de oferta de petróleo, pero que no haya tanta oferta de combustibles”",
+      "source": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPSG5CaHdVV1JxN1pNMTBRcHFhRFpTMEo0ODhwM1RFWGZmejNISDJvazJxN1NMQTV6LWswaWtqTlZ4eTQ1bEpqWmhQTXlKbURrNTY5RWhQZ3VKWFJtRHRFV01JbXNkeWY1QVpOTlM3YnM2QUlMYmxnQVVqM1Q4T3VmMy1KWThHUGI1TjhYVFR4RE51bkU2XzZYYXRrOU5Oenl6aWliYkNPaVpGT2xGOUg1bTFNNWF2MTAwcWR0a3hZLTlaWUZGdmk1X3k0WVpSdjhxRVJ4b0FERXJ1UE5TSkxRZzdsci00QTJNSEdRV3RTdXpfRFNQZ3BPOV9QYi0wNUJJdTNSOXRONmdVb25vQ2Njb3ZEbUdrSnlFYzhvVEF6VlRqbHVYay1FSlNR0gHEAkFVX3lxTE9DNmVSQjlqczBhSGpxTF9WZ3dhSzdRN1VqVzFNUXJiV0lfQ3I1X1FlcmJicFlvcDNFaHA4QWQ3SC1hbEh2UHBWQ1lOR09OaWNJWjdYOVpGNHpmWU1kb3FYYnZyMXFyd1k3QURnR2pxQlZsRXVDMm5xQm1fOEdTc0lDSUItVnZNTm5EczdzNDNYTlJrYS1IQWpfVWE2N3dEbTUtMlIwOGUxcEFZSGNMdnJQaWFsdG9OSEFrbmdOWG1Rb3dfQV9KcFNySzVCUEE1U1c4X1ZkQ3N0OGFqYVJpSmNVenJKMmJKeG04X0tDZHJfV1h5SWZadUgyU2pNbjltSW0wQ0hrcjNQSmx0WFpQQzdpeEpKX0JhMkpnQmNoekRtcVF5ZG04TFpSNjFIYV9aSkJObHFRZkk0Vy1VeVdSNGdlTmtneQ?oc=5",
+      "datetime": "2027-01-01T07:00:00.000Z",
       "topics": [
         {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
+          "id": "materias-primas",
+          "label": "Materias primas",
           "scenarioTag": null,
           "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
         }
       ],
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n110",
-      "headline": "Criptomonedas hoy: cotización de las principales divisas digitales al 31 de diciembre",
-      "summary": "Criptomonedas hoy: cotización de las principales divisas digitales al 31 de diciembre",
-      "source": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDNuTUJvOXpwOTFQcWRUSlFUMXhQZFZwZDY0RlhLMUFsUmxCdDU2bXZ5WDRfeThvX1d3NWVCb3N0RHlQcDl4RFZwcG9qaXZ5X2JESlRYTlBKeFJpYlRDcWdLbnJ0c0VfblhiVUhOazFZTGVUclZ2TFB5TzNkRlYxN3F0YXZISzFfcnJKSWFNT2ZDOTJWVDhLcTlRdHhBOVRNY1gweG85bEJGR3dvNVo5REJCczlyYmE5TzNuWUpCYmhFeTJfVXRvd2l2SFhiek1hRTFR?oc=5",
-      "datetime": "2027-01-01T02:00:00.000Z",
+      "id": "n123",
+      "headline": "Cuántos euros me dan por un dólar este 1 de enero",
+      "summary": "Cuántos euros me dan por un dólar este 1 de enero",
+      "source": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVg1N0hUcjNvajRFc25MN2w0ZVJzMTh0eVMtbG5RUlB3R19KN1dReHVkWGg3TmNiNFpKeVhpbEJjWi0wY1hoMHpDaDdFMVUzblhoS05MRkFvWjRHRUdmUDhoVzd0WWVvV3RjVV9fTDh5ekcyc3ZXWDBtWnBIUXVqdUVJZFlPQ0tTVHBXSVhIbm9JaWYtQ2NB0gGyAUFVX3lxTE1idEIyd2dUSXZNZDRDaVlKQUZqU0NOZWFfSnJ3OTRCWndrMC1Vc0ZBNXQzTHhRM2RFTk92Y2pORXQzbzJVbTdJQ1dMZjFGaXJZNjItbFI5dF80eWs5QzdMTXFsMzBJUkJUd2hkRnN2UDYzSUtObDZteThpZTdhRXVrYzMzcHJHclJmaTFrTno1ZkdKNmZwODVvMC1DSV9rMG4yMUNhNkZZWk80LUc5dERRYVE?oc=5",
+      "datetime": "2027-01-01T05:16:00.000Z",
       "topics": [
         {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
+          "id": "divisas",
+          "label": "Divisas",
           "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
         }
       ],
       "isNewScenarioCandidate": true
     },
     {
       "id": "n91",
-      "headline": "Peter Schiff les dice a los holders de Bitcoin que dejen de tener esperanzas, pero su propia elección cayó igual de lejos",
-      "summary": "Peter Schiff les dice a los holders de Bitcoin que dejen de tener esperanzas, pero su propia elección cayó igual de lejos",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BMkFmZy1RNFNpRXNGY3NUVld6eUIxRmRRT0UwQWUwT1dwRnZ2Z28zYjhqcmRrVHgtdnB3WU5jZzBkY1V4WC1QbURpUFVMeEV0Q0pvMF9KRXN5azlnQ2xOZ0xvWUtVbHRnanBWQ0xn?oc=5",
-      "datetime": "2027-01-01T01:25:52.000Z",
+      "headline": "LINK cae más que el mercado mientras el interés abierto sube en LINK y baja en dólares",
+      "summary": "LINK cae más que el mercado mientras el interés abierto sube en LINK y baja en dólares",
+      "source": "DiarioBitcoin",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaTFRWFdYS1dvYV9WdTd5Ti12c2JyQUI4NjFjRkxWa3VoalJLUkZreW9WSWE1cE4wbmxnZjV6V2VQTUVfSDlxUVBIc3doTXpDVnVuX2daS3FhcWExcnVZNFd0UTRmZFpvYUFvd0dGN01uX0VFVzh2YzExN2lZeG9EM0hYc2MzYVpFUnlaOV9zUTQxWDRTWXBGdmZBVk1YNWFMWXgtdl9lRnE4NzlLcWdmSENib0RCNll2NVh5aFdtMEl4TU1y?oc=5",
+      "datetime": "2027-01-01T05:09:00.000Z",
       "topics": [
+        {
+          "id": "divisas",
+          "label": "Divisas",
+          "scenarioTag": null,
+          "glossaryTerms": [
+            "Riesgo de divisa"
+          ],
+          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
+        },
         {
           "id": "criptomonedas",
           "label": "Criptomonedas",
@@ -111,7 +328,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n136",
+      "id": "n113",
       "headline": "Canadá amenaza con represalias por los aranceles de EEUU del 35% a sus automóviles",
       "summary": "Canadá amenaza con represalias por los aranceles de EEUU del 35% a sus automóviles",
       "source": "El Boletín",
@@ -131,7 +348,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n133",
+      "id": "n108",
       "headline": "EEUU eleva los aranceles a los automóviles canadienses y profundiza la guerra comercial",
       "summary": "EEUU eleva los aranceles a los automóviles canadienses y profundiza la guerra comercial",
       "source": "Yahoo",
@@ -160,67 +377,7 @@
       "isNewScenarioCandidate": false
     },
     {
-      "id": "n142",
-      "headline": "Trump sube aranceles a autos de Canadá al 35%",
-      "summary": "Trump sube aranceles a autos de Canadá al 35%",
-      "source": "Netnoticias",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVVSMXFPWGtBN1lRTnVSRllWeUdrcV96ZEJsd19kc0xTNV8xSE5BejlnT083Tm02RWRJVEJTMXNIekhsd3g0Wm5xRkhGbks5WHNjd1lsVEpDVkg2MEFTbVpCOXUtS2VfN3pTOW1MTEFfYk1KTkNHdUgwd0tBelRzQ1BoVm9peF9H?oc=5",
-      "datetime": "2026-12-31T23:47:08.000Z",
-      "topics": [
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n134",
-      "headline": "Trump sube al 35% el arancel a los autos y autopartes de Canadá",
-      "summary": "Trump sube al 35% el arancel a los autos y autopartes de Canadá",
-      "source": "EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0o3Ulo1MTlWQU5DblAwalBNcERXYjI4N1Y5N1J5dlNPRDNoRUNQNE84UWJJV3pESTNWOUdtNGk0bFY1RGhVbDFSdUlYMXI1b05mQTZ4dDJlbjM0cWRhMnFiTWVTQmVtS0VKblJFcHlMNDZZNzl0WlVGTnh6TUVJVWJNd2IyWU5Uam1ybWFlMHRONmxGb1VrelkwSEZxWWhvV2Fpc3ZzN00zY3hSWXfSAcIBQVVfeXFMT2dZWHBYSDVmTXROQ0RNcFZjZndMQ3ZCSkhqUEttdm9rU3RDU25Bd2dsa3g3XzdIcFFTOHR0R1M2ejBZRUhkSmRLTVZScWJidlBOSU9XOFhFUFFxS0o2akItR0xXc1dsNFlhZ3k3RlZ4UkswWEI2ZHhYVFUyS0x5UWtIUFZTOUVvdVg3cVFXOXpMejNOa1hsd2RWa01fX1NTZHhfX2N2LUdiZ2hHNXdEZ1hSYTQyalR1YmxManhZa3lNV3c?oc=5",
-      "datetime": "2026-12-31T23:39:51.000Z",
-      "topics": [
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n141",
-      "headline": "Trump sube aranceles a autos de Canadá de 25% a 35%, en nueva medida proteccionista",
-      "summary": "Trump sube aranceles a autos de Canadá de 25% a 35%, en nueva medida proteccionista",
-      "source": "Seattle Post-Intelligencer",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWNhem01aEZtZHBCeU5kQVZtYkJVMjNHYXdfcHo3LWdnOTlpbEtGU0hUY29LaUFpc2wwb1loTDJPRFVfNmNfQVlmZVFNM0hzUU9KWEE5aGh2UFNhOTlKYWs2MFRrR2pvWFA4aHBEX1YyWXlYNHVkRVhPTW4zT184ODA5a3FSckZwMkpRUjFSTXYxT0tK?oc=5",
-      "datetime": "2026-12-31T23:15:51.000Z",
-      "topics": [
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n114",
+      "id": "n94",
       "headline": "El petróleo se convierte en la materia prima con el mayor aumento de 2026",
       "summary": "El petróleo se convierte en la materia prima con el mayor aumento de 2026",
       "source": "IDNFinancials",
@@ -238,41 +395,12 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n135",
-      "headline": "EE. UU. eleva al 35% los aranceles al motor canadiense e intensifica la guerra comercial",
-      "summary": "EE. UU. eleva al 35% los aranceles al motor canadiense e intensifica la guerra comercial",
-      "source": "MarketScreener España",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVRYbjJ4UEpvelFaMWdvbUc1dnVTRi1wbzRtVjhqaGxwS3U4MFkwTnNBX3R4bG02emVEY1VfX3FTaVYzMFJvUDdDWkdkQU9rQUNXRFktM1VaNG9YM09JVGZfNTliU0RqYVVMVVZOR0FlSWdjd1l5N2hWVmkwZUpFMDlQNEZPR09kaDNRM2FrUGsxUWR4RnAxb1lQNkxxUGw0QmFuM0RDZndSYmJVamNGNGFKRzVuQ0V2WE50M3hR?oc=5",
-      "datetime": "2026-12-31T21:45:15.000Z",
-      "topics": [
-        {
-          "id": "geopolitica",
-          "label": "Volatilidad geopolítica",
-          "scenarioTag": "Volatilidad",
-          "glossaryTerms": [
-            "Volatilidad"
-          ],
-          "note": "Los eventos geopolíticos inesperados suelen traducirse en un aumento temporal de la volatilidad: oscilaciones de precio más amplias de lo habitual en varias clases de activos a la vez."
-        },
-        {
-          "id": "comercio-aranceles",
-          "label": "Comercio internacional y aranceles",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Diversificación"
-          ],
-          "note": "Los cambios en aranceles o relaciones comerciales pueden afectar de forma desigual a distintos sectores y países, lo que conecta con la idea de diversificar entre regiones."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n94",
-      "headline": "Dólar y petróleo lideran las mejores inversiones de 2026; cripto y metales pinchan",
-      "summary": "Dólar y petróleo lideran las mejores inversiones de 2026; cripto y metales pinchan",
-      "source": "Merca2.es",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YTGpsamRuN3dXbGYzdnlweUU5NUFJblNlZC1jd3dMTm4ySGR6cGQ1WXpmbThleGhPVlhlcmNFQVRWNWk0d0kxQ2EtSER4UlJPR0RRZGJnUTJpSjBfd0djeDVJNmFTSmtyb2RyNEFRaGtUTkhHVVlKbVY2T2hfUQ?oc=5",
-      "datetime": "2026-12-31T20:27:13.000Z",
+      "id": "n107",
+      "headline": "El petróleo trepó hasta los u$s 90 y cerró con una ganancia anual de más del 40%",
+      "summary": "El petróleo trepó hasta los u$s 90 y cerró con una ganancia anual de más del 40%",
+      "source": "Ambito",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDdaVUxXVFNpcEZMTTI0SVctWWVDcVlRWGtsd2o4dFBXM3dyYVpOb25EdXcwVkpmb3EyT2lCaS11dGt1bGNqNXduOGczcDQtbUcxVjdBVVF3RmREWUFiQjBYNjFfZDZjWVFSN3Y1WTJNZ3hWcXFMa2Z0endBRVFvdzhSelltMUtuQWFhcV91LXA4UUtYaWJVc0I4bkFBQ0RZLU5uQURTekViUHVkNzFYcU9EUXHSAboBQVVfeXFMT1o4ZnhqOFBranQwYjhOUzNmdFNxN0dIeURlZk5FcnFWRXpqQW9RN0pVSk5aLWw1bUtvdEhkOHAtdUtzNnF1ZS14amJjWUNiQjVRZ2VpR2pack1UZmViME5IM2stS1FQZ0lHR1MxME5xVGZCWDNnWW5OaDhoMThXbjNQMFRqWE1udVdMMExHZkMwN04tTEZiVXRiQ1JMVENvdmR2bzJ4SU1OcWVTR3BrQ3NpRzYyZGxJRkZB?oc=5",
+      "datetime": "2026-12-31T20:22:07.000Z",
       "topics": [
         {
           "id": "materias-primas",
@@ -280,32 +408,16 @@
           "scenarioTag": null,
           "glossaryTerms": [],
           "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
-        },
-        {
-          "id": "divisas",
-          "label": "Divisas",
-          "scenarioTag": null,
-          "glossaryTerms": [
-            "Riesgo de divisa"
-          ],
-          "note": "Los movimientos de tipo de cambio afectan al valor, en tu propia divisa, de cualquier inversión hecha en una divisa distinta — es lo que en el glosario se llama riesgo de divisa."
-        },
-        {
-          "id": "criptomonedas",
-          "label": "Criptomonedas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Esta app no cubre criptomonedas: no forman parte de los fondos indexados de renta fija o variable explicados aquí, y tienen una dinámica de riesgo propia no tratada en esta teoría."
         }
       ],
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n115",
+      "id": "n100",
       "headline": "El petróleo, la materia prima que más se revalorizó en 2026; los metales preciosos sufren un duro revés",
       "summary": "El petróleo, la materia prima que más se revalorizó en 2026; los metales preciosos sufren un duro revés",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6dUxsU1B2V1JJZjlUOTNTSGFMYVVCdlJsR1hkWC1aTU42a0ZGMllYRzh5U0pfZWtDWHNHYlBEcmdpUkRtZm5xaFU1dk5sYUlpTUctQUQ3THRoUmRXOFBqblpvcjVIaE1qenAzTEIybzQ2eXEycXdJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44Rmx2VldGSHhQalJ4UkJ3UnF4TzRLT08yYl9Jc3BCUWc1WXVmUFRwc3l0UXp6OEh5UmozcGF2TndGNW9hei04ZGYxZkRGMWEzWGZ5T2lUMlMwOWJPSzBCcWdvN25iY1BKblBjemx3RVRsNUpRUTZ2ZQ?oc=5",
       "datetime": "2026-12-31T20:20:18.000Z",
       "topics": [
         {
@@ -319,25 +431,7 @@
       "isNewScenarioCandidate": true
     },
     {
-      "id": "n131",
-      "headline": "El petróleo trepó hasta los u$s 90 y cerró con una ganancia anual de más del 40%",
-      "summary": "El petróleo trepó hasta los u$s 90 y cerró con una ganancia anual de más del 40%",
-      "source": "Ambito",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDdaVUxXVFNpcEZMTTI0SVctWWVDcVlRWGtsd2o4dFBXM3dyYVpOb25EdXcwVkpmb3EyT2lCaS11dGt1bGNqNXduOGczcDQtbUcxVjdBVVF3RmREWUFiQjBYNjFfZDZjWVFSN3Y1WTJNZ3hWcXFMa2Z0endBRVFvdzhSelltMUtuQWFhcV91LXA4UUtYaWJVc0I4bkFBQ0RZLU5uQURTekViUHVkNzFYcU9EUXHSAboBQVVfeXFMT1o4ZnhqOFBranQwYjhOUzNmdFNxN0dIeURlZk5FcnFWRXpqQW9RN0pVSk5aLWw1bUtvdEhkOHAtdUtzNnF1ZS14amJjWUNiQjVRZ2VpR2pack1UZmViME5IM2stS1FQZ0lHR1MxME5xVGZCWDNnWW5OaDhoMThXbjNQMFRqWE1udVdMMExHZkMwN04tTEZiVXRiQ1JMVENvdmR2bzJ4SU1OcWVTR3BrQ3NpRzYyZGxJRkZB?oc=5",
-      "datetime": "2026-12-31T20:08:00.000Z",
-      "topics": [
-        {
-          "id": "materias-primas",
-          "label": "Materias primas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
-        }
-      ],
-      "isNewScenarioCandidate": true
-    },
-    {
-      "id": "n16",
+      "id": "n5",
       "headline": "Inflación 2026: qué pasó con los precios en diciembre, cómo cerró el año y el factor que puede complicar la baja",
       "summary": "Inflación 2026: qué pasó con los precios en diciembre, cómo cerró el año y el factor que puede complicar la baja",
       "source": "Infobae",
@@ -355,84 +449,6 @@
         }
       ],
       "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n12",
-      "headline": "Inflación Diciembre 2026 fue 1.5% según LyP. IPC 2026 30.2%",
-      "summary": "Inflación Diciembre 2026 fue 1.5% según LyP. IPC 2026 30.2%",
-      "source": "Fundación Libertad y Progreso",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2xDVmV4YWhmeDZzMDVpeEk2NGlxLUFjUU16Z1p5NnY2NTRib3pLUkg5dVRLc0dZek5WbWpscnpuYTZWcGxKVmJySXNxMHJGSmNCRnJ3SEJfUzJmU3VrRjVodUNqbWpoeVVmSE4wNXltTFc5a0RZSGVtOUVwNms1bmo2LXhjX0xtWWE4SG9GRjlkLWExOFNteU9FTmY0VXNjMkhDNE9UV2otV1gxNDZYNFpHN1l5SmxMQVZMWlB0ZTk?oc=5",
-      "datetime": "2026-12-31T17:05:46.000Z",
-      "topics": [
-        {
-          "id": "inflacion",
-          "label": "Inflación",
-          "scenarioTag": "Inflación",
-          "glossaryTerms": [
-            "Rentabilidad histórica vs. futura"
-          ],
-          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n18",
-      "headline": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
-      "summary": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
-      "source": "Rosario Finanzas",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2dtLWVVU2d4WGlBdUtmVjRmZUcyYUJhVVJTdm92bnZ4YkRBQzhkSFVBX3VfQWJjdWJGbXlhc28ydGNxWnJKRVZPQW8xSnd2MTlzVldsOE1YekUzYnMtNU93VC1uMmMtb1RJeFpKZEw2aEFyRU03aUpkT0VIc21kZHAwb3lOelFyc1hZczVxWFlPVW9BWi1IZVZIdTZVUERBeEd4V05jLVNldmJoTFRCT0hHTlZfQkY1NHM5LTBVcWJwZS1HSzVIOXpBa2F6QVJsN3R4Tg?oc=5",
-      "datetime": "2026-12-31T15:40:00.000Z",
-      "topics": [
-        {
-          "id": "inflacion",
-          "label": "Inflación",
-          "scenarioTag": "Inflación",
-          "glossaryTerms": [
-            "Rentabilidad histórica vs. futura"
-          ],
-          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n20",
-      "headline": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
-      "summary": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
-      "source": "Ambito",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOclZMd1NDUjBLbkdBZEctTF94Qmt1emFiXzVkNXdjWDBWMFdWb294VHJ4UTFUZ2lCUkVJdFNXMFZKb2RTRWpkcG1wbU5ycUg3MUhDSXN5UDJzekx1Z0pOMTJud1A1dmxOWGxnaVI1SW94cFVYaWVNemFkYUJGQ0VGVm9EUWljVG9sc1E1OTRNUl9qeEtfT0F0UmVTTzZzY01jbjBkLUpnTGd5WGNHSU9LVUhMMXVSZU41SUZpUFFJMlNXRF9yQWVvSU9UQdIB0AFBVV95cUxOUlJFeWU2MGhMVEVSNnFueFZ3RVB3Z2hkQl9yVU1YNTFWUG5vNUttc3hhcjAxdUpISUM4Q25mcThQS3NhN0tJQXJIc1lVTEhkUWFFTVVTbEZSbHlNX0RXbHo5WS1yVlc4VzFlcjRRN0NzVjNMQmJIYkRGbkk5N2tMbE5WelRTZ3k5ZkJwWWYyX3lxSXdHX1BwMW5ENDhxWVhtLUoydWZFYndHWWNXeHlYeTIxSHA2dVpFOGZhVkYxbnNQUHEyTURqbzdvM3JpSWo5?oc=5",
-      "datetime": "2026-12-31T15:40:00.000Z",
-      "topics": [
-        {
-          "id": "inflacion",
-          "label": "Inflación",
-          "scenarioTag": "Inflación",
-          "glossaryTerms": [
-            "Rentabilidad histórica vs. futura"
-          ],
-          "note": "Una inflación distinta de la esperada cambia la rentabilidad real (descontada la inflación) de cualquier inversión, y puede erosionar el valor de cupones fijos pactados de antemano."
-        }
-      ],
-      "isNewScenarioCandidate": false
-    },
-    {
-      "id": "n132",
-      "headline": "Precios del petróleo escalan 6% ante amenaza militar de Estados Unidos contra Irán",
-      "summary": "Precios del petróleo escalan 6% ante amenaza militar de Estados Unidos contra Irán",
-      "source": "Xpectro",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQU14YzJDQzRDWFZ0TmxZdlFISDU4SmpfdG5ma3dnbWEyd2N6RS1sejBQNjZDYTVkeEVPSEpBMkJSSnoxYjM3bGR4SDhRRndSSlp1S2tNcjJiR1ZHMXB6Q1RYWkdkNi1KZWdGQUt6YWNGX1A4bEZTNnZOVjhVVVlIVGtRaEpNSktEbnFUZlJfWGhianJkeGRkV1NYQ2M4VTFUTjhnM2FMTQ?oc=5",
-      "datetime": "2026-12-31T13:46:54.000Z",
-      "topics": [
-        {
-          "id": "materias-primas",
-          "label": "Materias primas",
-          "scenarioTag": null,
-          "glossaryTerms": [],
-          "note": "Las materias primas pueden afectar indirectamente a la inflación y a sectores concretos de la renta variable, pero no se explican en detalle en esta app."
-        }
-      ],
-      "isNewScenarioCandidate": true
     }
   ]
 }
